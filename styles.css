@@ -996,6 +996,8 @@ p  { color: var(--gray-600); }
 .social-links a.sl-instagram:focus-visible { background: linear-gradient(45deg, #f9ce34, #ee2a7b 55%, #6228d7); }
 .social-links a.sl-facebook:hover,
 .social-links a.sl-facebook:focus-visible { background: #1877f2; }
+.social-links a.sl-linkedin:hover,
+.social-links a.sl-linkedin:focus-visible { background: #0a66c2; }
 
 /* --- Subpage Layout --- */
 .page-header {
