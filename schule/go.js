@@ -1,4 +1,4 @@
-// School flyer redirect: /schule/?v=<flyer> → App Store (ct=schule-<flyer>) or Google Play (utm_campaign=<flyer>).
+// School flyer redirect: /schule/?v=<flyer-id, e.g. f01> → App Store (ct=schule-<flyer>) or Google Play (utm_campaign=<flyer>).
 // Schul-Flyer-Weiterleitung: /schule/?v=<flyer> → App Store (ct=schule-<flyer>) oder Google Play (utm_campaign=<flyer>).
 // Typed address without ?v= counts as "allg". Desktop or unknown devices see both store buttons instead.
 // Eingetippte Adresse ohne ?v= zählt als "allg". Computer oder unbekannte Geräte sehen stattdessen beide Store-Knöpfe.
