@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Mnenja</p>
+    <h2 class="section-title">Mnenja učencev</h2>
+    <p class="section-subtitle">Prave ocene iz App Store in Google Play.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Najboljša aplikacija kot osrednja točka za več tujih jezikov. Birkenbihlova metoda (preizkušena je bila za španščino) je tu zelo dobro izvedena: razumljiva, dosledna in resnično uporabna v vsakdanjem življenju, od dekodiranja do aktivnega govorjenja. Posebej me je navdušila predanost razvijalca: na vsa moja poročila o napakah se je takoj odzval in jih nemudoma odpravil. Poleg tega je tu še izjemno pošteno 30-dnevno poskusno obdobje – dovolj časa, da aplikacijo v miru preizkusite. Jasno priporočam!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· prevedeno iz nemščine</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Že dolgo sem čakal na pravo izvedbo Birkenbihlove metode in upam, da mi bo ta aplikacija prinesla znatne izboljšave v mojih prizadevanjih. Doslej se zdi obetavno. Podpora je vrhunska.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· prevedeno iz nemščine</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Odlično orodje za učenje jezikov 🔥 Najbolj mi je všeč, da zdaj najdem brezplačne e-knjige, ki jih lahko dešifriram in berem v ciljnem jeziku! Po moji prvi oceni se je oglasil razvijalec in upošteval moje povratne informacije. Napake so odpravljene, na voljo pa so nove funkcije, ki celotno izkušnjo naredijo veliko prijetnejšo. Z novimi možnostmi predvajanja lahko izberem posamezne besede ali stavke ter jih predvajam tako pogosto in tako hitro, kot želim. Hvala za prisluhnitev.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· prevedeno iz angleščine</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Končno aplikacija za ljubitelje metode učenja jezikov po Veri F. Birkenbihl. Štiri koraki metode so izvedeni avtentično in elegantno. Zelo predan in predvsem odprt razvijalec. Nad manjšimi začetnimi težavami se lahko brez težav spregleda, predvsem zato, ker se aplikacija nenehno izboljšuje. Aplikaciji in razvijalcu želim veliko uspeha.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· prevedeno iz nemščine</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>To aplikacijo lahko zelo priporočam. Prihrani veliko časa in znatno pospeši učenje jezikov 💯💥. Razvijalci pazijo, da vse deluje pravilno, in vse težave rešujejo zelo hitro.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· prevedeno iz poljščine</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> vietnamščina</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Mnenja</p>
-    <h2 class="section-title">Mnenja učencev</h2>
-    <p class="section-subtitle">Prave ocene iz App Store in Google Play.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Najboljša aplikacija kot osrednja točka za več tujih jezikov. Birkenbihlova metoda (preizkušena je bila za španščino) je tu zelo dobro izvedena: razumljiva, dosledna in resnično uporabna v vsakdanjem življenju, od dekodiranja do aktivnega govorjenja. Posebej me je navdušila predanost razvijalca: na vsa moja poročila o napakah se je takoj odzval in jih nemudoma odpravil. Poleg tega je tu še izjemno pošteno 30-dnevno poskusno obdobje – dovolj časa, da aplikacijo v miru preizkusite. Jasno priporočam!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· prevedeno iz nemščine</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Že dolgo sem čakal na pravo izvedbo Birkenbihlove metode in upam, da mi bo ta aplikacija prinesla znatne izboljšave v mojih prizadevanjih. Doslej se zdi obetavno. Podpora je vrhunska.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· prevedeno iz nemščine</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Odlično orodje za učenje jezikov 🔥 Najbolj mi je všeč, da zdaj najdem brezplačne e-knjige, ki jih lahko dešifriram in berem v ciljnem jeziku! Po moji prvi oceni se je oglasil razvijalec in upošteval moje povratne informacije. Napake so odpravljene, na voljo pa so nove funkcije, ki celotno izkušnjo naredijo veliko prijetnejšo. Z novimi možnostmi predvajanja lahko izberem posamezne besede ali stavke ter jih predvajam tako pogosto in tako hitro, kot želim. Hvala za prisluhnitev.</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· prevedeno iz angleščine</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Končno aplikacija za ljubitelje metode učenja jezikov po Veri F. Birkenbihl. Štiri koraki metode so izvedeni avtentično in elegantno. Zelo predan in predvsem odprt razvijalec. Nad manjšimi začetnimi težavami se lahko brez težav spregleda, predvsem zato, ker se aplikacija nenehno izboljšuje. Aplikaciji in razvijalcu želim veliko uspeha.</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· prevedeno iz nemščine</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>To aplikacijo lahko zelo priporočam. Prihrani veliko časa in znatno pospeši učenje jezikov 💯💥. Razvijalci pazijo, da vse deluje pravilno, in vse težave rešujejo zelo hitro.</blockquote>
-        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· prevedeno iz poljščine</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

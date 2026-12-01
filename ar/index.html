@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">التعليقات</p>
+    <h2 class="section-title">ما يقوله المتعلمون</h2>
+    <p class="section-subtitle">تقييمات حقيقية من متجر التطبيقات وGoogle Play.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>أفضل تطبيق كنقطة مركزية لتعلم عدة لغات أجنبية. تم تطبيق طريقة بيركينبيهل (تم اختبارها مع اللغة الإسبانية) بشكل جيد جدًا هنا: فهي واضحة ومتسقة وقابلة للاستخدام الفعلي في الحياة اليومية، بدءًا من فك الرموز وصولًا إلى التحدث الفعلي. أعجبني بشكل خاص التزام المطور: فقد تم الرد فورًا على جميع تقارير الأخطاء التي أرسلتها وتم إصلاحها على الفور. بالإضافة إلى فترة التجربة العادلة بشكل غير عادي والتي تبلغ 30 يومًا – وهي فترة كافية لاختبار التطبيق بهدوء. أوصي به بشدة!</blockquote>
+        <figcaption><strong>دوك و.</strong> · Google Play <span class="review-note" data-orig="de">· مترجم من الألمانية</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>لقد انتظرتُ طويلاً تطبيقًا حقيقيًّا لمنهج بيركينبيهل، وآمل أن أحقق تحسنًا ملحوظًا في جهودي بفضل هذا التطبيق. حتى الآن، تبدو البداية جيدة. خدمة الدعم رائعة.</blockquote>
+        <figcaption><strong>Celt0203</strong> · متجر التطبيقات <span class="review-note" data-orig="de">· مترجم من الألمانية</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>أداة رائعة لتعلم اللغات 🔥 أكثر ما يعجبني هو أنه يمكنك الآن العثور على كتب إلكترونية مجانية يمكنك فك رموزها وقراءتها باللغة التي تريد تعلمها! بعد تقييمي الأول، تواصل معي المطور واستمع إلى ملاحظاتي. تم إصلاح الأخطاء، وهناك ميزات جديدة تجعل التجربة أكثر متعة. بفضل خيارات التشغيل الجديدة، يمكنني اختيار كلمات أو جمل معينة وتشغيلها بالسرعة والعدد الذي أريده. شكرًا على الاستماع.</blockquote>
+        <figcaption><strong>بن س.</strong> · Google Play <span class="review-note" data-orig="en">· مترجم من الإنجليزية</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>أخيرًا تطبيق لمحبي طريقة تعلم اللغات وفقًا لفيرا ف. بيركنبيل. يتم تنفيذ الخطوات الأربع للطريقة بأصالة وأناقة. مطور متفانٍ للغاية، والأهم من ذلك أنه منفتح. يمكن التغاضي بسهولة عن بعض المشكلات البسيطة في البداية، خاصةً لأن التطبيق يخضع للتحسين المستمر. أتمنى للتطبيق والمطور نجاحًا كبيرًا.</blockquote>
+        <figcaption><strong>ستيفان سي.</strong> · Google Play <span class="review-note" data-orig="de">· مترجم من الألمانية</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>أوصي بشدة بهذا التطبيق. فهو يوفر الكثير من الوقت ويسرع عملية تعلم اللغات بشكل ملحوظ 💯💥. يحرص المطورون على أن يعمل كل شيء بشكل صحيح، ويحلون جميع المشكلات بسرعة كبيرة.</blockquote>
+        <figcaption><strong>داويد ج.</strong> · Google Play <span class="review-note" data-orig="pl">· مترجم من البولندية</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> الفيتنامية</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">التعليقات</p>
-    <h2 class="section-title">ما يقوله المتعلمون</h2>
-    <p class="section-subtitle">تقييمات حقيقية من متجر التطبيقات وGoogle Play.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>أفضل تطبيق كنقطة مركزية لتعلم عدة لغات أجنبية. تم تطبيق طريقة بيركينبيهل (تم اختبارها مع اللغة الإسبانية) بشكل جيد جدًا هنا: فهي واضحة ومتسقة وقابلة للاستخدام الفعلي في الحياة اليومية، بدءًا من فك الرموز وصولًا إلى التحدث الفعلي. أعجبني بشكل خاص التزام المطور: فقد تم الرد فورًا على جميع تقارير الأخطاء التي أرسلتها وتم إصلاحها على الفور. بالإضافة إلى فترة التجربة العادلة بشكل غير عادي والتي تبلغ 30 يومًا – وهي فترة كافية لاختبار التطبيق بهدوء. أوصي به بشدة!</blockquote>
-        <figcaption><strong>دوك و.</strong> · Google Play <span class="review-note" data-orig="de">· مترجم من الألمانية</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>لقد انتظرتُ طويلاً تطبيقًا حقيقيًّا لمنهج بيركينبيهل، وآمل أن أحقق تحسنًا ملحوظًا في جهودي بفضل هذا التطبيق. حتى الآن، تبدو البداية جيدة. خدمة الدعم رائعة.</blockquote>
-        <figcaption><strong>Celt0203</strong> · متجر التطبيقات <span class="review-note" data-orig="de">· مترجم من الألمانية</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>أداة رائعة لتعلم اللغات 🔥 أكثر ما يعجبني هو أنه يمكنك الآن العثور على كتب إلكترونية مجانية يمكنك فك رموزها وقراءتها باللغة التي تريد تعلمها! بعد تقييمي الأول، تواصل معي المطور واستمع إلى ملاحظاتي. تم إصلاح الأخطاء، وهناك ميزات جديدة تجعل التجربة أكثر متعة. بفضل خيارات التشغيل الجديدة، يمكنني اختيار كلمات أو جمل معينة وتشغيلها بالسرعة والعدد الذي أريده. شكرًا على الاستماع.</blockquote>
-        <figcaption><strong>بن س.</strong> · Google Play <span class="review-note" data-orig="en">· مترجم من الإنجليزية</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>أخيرًا تطبيق لمحبي طريقة تعلم اللغات وفقًا لفيرا ف. بيركنبيل. يتم تنفيذ الخطوات الأربع للطريقة بأصالة وأناقة. مطور متفانٍ للغاية، والأهم من ذلك أنه منفتح. يمكن التغاضي بسهولة عن بعض المشكلات البسيطة في البداية، خاصةً لأن التطبيق يخضع للتحسين المستمر. أتمنى للتطبيق والمطور نجاحًا كبيرًا.</blockquote>
-        <figcaption><strong>ستيفان سي.</strong> · Google Play <span class="review-note" data-orig="de">· مترجم من الألمانية</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>أوصي بشدة بهذا التطبيق. فهو يوفر الكثير من الوقت ويسرع عملية تعلم اللغات بشكل ملحوظ 💯💥. يحرص المطورون على أن يعمل كل شيء بشكل صحيح، ويحلون جميع المشكلات بسرعة كبيرة.</blockquote>
-        <figcaption><strong>داويد ج.</strong> · Google Play <span class="review-note" data-orig="pl">· مترجم من البولندية</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

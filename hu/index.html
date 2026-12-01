@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Vélemények</p>
+    <h2 class="section-title">A tanulók véleménye</h2>
+    <p class="section-subtitle">Valódi vélemények az App Store-ból és a Google Play-ről.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>A legjobb alkalmazás több idegen nyelv tanulásához. A Birkenbihl-módszer (spanyol nyelven teszteltem) itt nagyon jól van megvalósítva: érthető, következetes és a mindennapi életben valóban használható, a dekódolástól az aktív beszédig. Különösen lenyűgözött a fejlesztő elkötelezettsége: minden hibajelentésemre azonnal reagáltak, és azokat haladéktalanul kijavították. Ehhez jön még a szokatlanul nagylelkű 30 napos próbaidőszak – elég idő ahhoz, hogy nyugodtan kipróbálhassuk az alkalmazást. Határozottan ajánlom!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· németről fordítva</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Már régóta vártam a Birkenbihl-módszer valódi megvalósítására, és remélem, hogy ez az alkalmazás jelentős javulást hoz majd a tanulási erőfeszítéseimben. Eddig jól alakul. A ügyfélszolgálat kiváló.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· németből fordítva</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Egy nagyszerű nyelvtanulási eszköz 🔥 A legjobban az tetszik, hogy most már ingyenes e-könyveket is találhatok, amelyeket a célnyelven dekódolhatok és elolvashatok! Az első értékelésem után a fejlesztő felvette velem a kapcsolatot, és figyelembe vette a visszajelzésemet. A hibákat kijavították, és új funkciók is megjelentek, amelyek sokkal kellemesebbé teszik a használatot. Az új lejátszási beállítások segítségével kiválaszthatok egyes szavakat vagy mondatokat, és annyiszor és olyan gyorsan lejátszhatom őket, amennyiszer és olyan gyorsan akarom. Köszönöm, hogy meghallgattatok.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· angolról fordítva</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Végre egy alkalmazás a Vera F. Birkenbihl nyelvtanulási módszer rajongói számára. A módszer négy lépését hitelesen és elegánsan valósítják meg. Nagyon elkötelezett és mindenekelőtt nyitott fejlesztő. A kisebb kezdeti hibákat könnyedén el lehet nézni, főleg azért, mert az alkalmazást folyamatosan fejlesztik. Nagy sikert kívánok az alkalmazásnak és a fejlesztőnek.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· németből fordítva</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Nagyon ajánlom ezt az alkalmazást. Sokat spórol az időn, és jelentősen felgyorsítja a nyelvtanulást 💯💥. A fejlesztők gondoskodnak arról, hogy minden megfelelően működjön, és minden problémát nagyon gyorsan megoldanak.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· lengyel nyelvről fordítva</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> vietnámi</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Vélemények</p>
-    <h2 class="section-title">A tanulók véleménye</h2>
-    <p class="section-subtitle">Valódi vélemények az App Store-ból és a Google Play-ről.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>A legjobb alkalmazás több idegen nyelv tanulásához. A Birkenbihl-módszer (spanyol nyelven teszteltem) itt nagyon jól van megvalósítva: érthető, következetes és a mindennapi életben valóban használható, a dekódolástól az aktív beszédig. Különösen lenyűgözött a fejlesztő elkötelezettsége: minden hibajelentésemre azonnal reagáltak, és azokat haladéktalanul kijavították. Ehhez jön még a szokatlanul nagylelkű 30 napos próbaidőszak – elég idő ahhoz, hogy nyugodtan kipróbálhassuk az alkalmazást. Határozottan ajánlom!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· németről fordítva</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Már régóta vártam a Birkenbihl-módszer valódi megvalósítására, és remélem, hogy ez az alkalmazás jelentős javulást hoz majd a tanulási erőfeszítéseimben. Eddig jól alakul. A ügyfélszolgálat kiváló.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· németből fordítva</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Egy nagyszerű nyelvtanulási eszköz 🔥 A legjobban az tetszik, hogy most már ingyenes e-könyveket is találhatok, amelyeket a célnyelven dekódolhatok és elolvashatok! Az első értékelésem után a fejlesztő felvette velem a kapcsolatot, és figyelembe vette a visszajelzésemet. A hibákat kijavították, és új funkciók is megjelentek, amelyek sokkal kellemesebbé teszik a használatot. Az új lejátszási beállítások segítségével kiválaszthatok egyes szavakat vagy mondatokat, és annyiszor és olyan gyorsan lejátszhatom őket, amennyiszer és olyan gyorsan akarom. Köszönöm, hogy meghallgattatok.</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· angolról fordítva</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Végre egy alkalmazás a Vera F. Birkenbihl nyelvtanulási módszer rajongói számára. A módszer négy lépését hitelesen és elegánsan valósítják meg. Nagyon elkötelezett és mindenekelőtt nyitott fejlesztő. A kisebb kezdeti hibákat könnyedén el lehet nézni, főleg azért, mert az alkalmazást folyamatosan fejlesztik. Nagy sikert kívánok az alkalmazásnak és a fejlesztőnek.</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· németből fordítva</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Nagyon ajánlom ezt az alkalmazást. Sokat spórol az időn, és jelentősen felgyorsítja a nyelvtanulást 💯💥. A fejlesztők gondoskodnak arról, hogy minden megfelelően működjön, és minden problémát nagyon gyorsan megoldanak.</blockquote>
-        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· lengyel nyelvről fordítva</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

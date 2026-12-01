@@ -313,6 +313,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">レビュー</p>
+    <h2 class="section-title">学習者の声</h2>
+    <p class="section-subtitle">App StoreおよびGoogle Playからの実際のレビュー。</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>複数の外国語をまとめて学習できる最高のアプリです。ビルケンビール・メソッド（スペイン語で試しました）が、ここでは非常にうまく実践されています。分かりやすく、一貫性があり、解読から能動的な会話まで、日常生活で実際に活用できます。 特に感銘を受けたのは、開発者の熱意です。私が報告した不具合にはすべて即座に対応され、速やかに修正されました。さらに、30日間という異例に手厚い試用期間も魅力的で、じっくりと試すのに十分な時間です。強くお勧めします！</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· ドイツ語からの翻訳</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>ビルケンビール・メソッドの真の実用化を長い間待ち望んでいましたが、このアプリによって私の学習が大幅に改善されることを期待しています。今のところ順調なスタートを切っています。サポートも最高です。</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· ドイツ語から翻訳</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>語学学習に最適なツールです 🔥 特に気に入っているのは、学習目標の言語で解読・読解できる無料の電子書籍が見つかるようになったことです！最初のレビューを投稿した後、開発者から連絡があり、私のフィードバックに耳を傾けてくれました。 不具合は修正され、使い心地を格段に良くしてくれる新機能も追加されました。新しい再生オプションを使えば、特定の単語や文を抜き出して、好きなだけ、好きな速さで再生できます。私の意見に耳を傾けてくれてありがとう。</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· 英語からの翻訳</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>ついに、ヴェラ・F・ビルケンビール流の語学学習法ファン向けのアプリが登場しました。このメソッドの4つのステップが、忠実に、かつ洗練された形で実装されています。開発者は非常に熱心で、何よりもオープンな姿勢を持っています。 些細な初期の不具合は、アプリが継続的に改善されていることを考えれば、気楽に目をつぶることができます。このアプリと開発者の皆様の大きな成功を願っています。</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· ドイツ語から翻訳</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>このアプリは強くお勧めします。時間を大幅に節約でき、語学学習を著しく加速させてくれます 💯💥。開発者はすべてが正しく機能するよう細心の注意を払い、あらゆる問題を非常に迅速に解決してくれます。</blockquote>
+        <figcaption><strong>ダヴィド・J.</strong> · Google Play <span class="review-note" data-orig="pl">· ポーランド語から翻訳</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -549,55 +598,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> ベトナム語</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">レビュー</p>
-    <h2 class="section-title">学習者の声</h2>
-    <p class="section-subtitle">App StoreおよびGoogle Playからの実際のレビュー。</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>複数の外国語をまとめて学習できる最高のアプリです。ビルケンビール・メソッド（スペイン語で試しました）が、ここでは非常にうまく実践されています。分かりやすく、一貫性があり、解読から能動的な会話まで、日常生活で実際に活用できます。 特に感銘を受けたのは、開発者の熱意です。私が報告した不具合にはすべて即座に対応され、速やかに修正されました。さらに、30日間という異例に手厚い試用期間も魅力的で、じっくりと試すのに十分な時間です。強くお勧めします！</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· ドイツ語からの翻訳</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>ビルケンビール・メソッドの真の実用化を長い間待ち望んでいましたが、このアプリによって私の学習が大幅に改善されることを期待しています。今のところ順調なスタートを切っています。サポートも最高です。</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· ドイツ語から翻訳</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>語学学習に最適なツールです 🔥 特に気に入っているのは、学習目標の言語で解読・読解できる無料の電子書籍が見つかるようになったことです！最初のレビューを投稿した後、開発者から連絡があり、私のフィードバックに耳を傾けてくれました。 不具合は修正され、使い心地を格段に良くしてくれる新機能も追加されました。新しい再生オプションを使えば、特定の単語や文を抜き出して、好きなだけ、好きな速さで再生できます。私の意見に耳を傾けてくれてありがとう。</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· 英語からの翻訳</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>ついに、ヴェラ・F・ビルケンビール流の語学学習法ファン向けのアプリが登場しました。このメソッドの4つのステップが、忠実に、かつ洗練された形で実装されています。開発者は非常に熱心で、何よりもオープンな姿勢を持っています。 些細な初期の不具合は、アプリが継続的に改善されていることを考えれば、気楽に目をつぶることができます。このアプリと開発者の皆様の大きな成功を願っています。</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· ドイツ語から翻訳</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>このアプリは強くお勧めします。時間を大幅に節約でき、語学学習を著しく加速させてくれます 💯💥。開発者はすべてが正しく機能するよう細心の注意を払い、あらゆる問題を非常に迅速に解決してくれます。</blockquote>
-        <figcaption><strong>ダヴィド・J.</strong> · Google Play <span class="review-note" data-orig="pl">· ポーランド語から翻訳</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

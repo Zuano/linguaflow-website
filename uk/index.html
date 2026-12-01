@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Відгуки</p>
+    <h2 class="section-title">Що кажуть учні</h2>
+    <p class="section-subtitle">Справжні відгуки з App Store та Google Play.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Найкращий додаток як центральний ресурс для вивчення кількох іноземних мов. Метод Біркенбіля (тестувався на іспанській мові) тут реалізовано дуже добре: зрозуміло, послідовно та дійсно корисно у повсякденному житті — від розшифрування до активного мовлення. Особливо мене вразила зацікавленість розробника: на всі мої повідомлення про помилки реагували миттєво, і їх одразу виправляли. До того ж надзвичайно справедливий 30-денний пробний період — достатньо часу, щоб спокійно протестувати додаток. Однозначно рекомендую!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· перекладено з німецької</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Давно чекав на справжню реалізацію методу Біркенбіля і сподіваюся, що цей додаток значно покращить мої результати. Поки що все виглядає добре. Служба підтримки — на найвищому рівні.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· перекладено з німецької</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Чудовий інструмент для вивчення мов 🔥 Найбільше мені подобається, що тепер можна знайти безкоштовні електронні книги, які можна розшифрувати та прочитати мовою, яку вивчаєш! Після мого першого відгуку розробник зв’язався зі мною та врахував мої зауваження. Помилки виправлено, а нові функції роблять користування додатком набагато приємнішим. Завдяки новим опціям відтворення я можу виділяти окремі слова чи речення та відтворювати їх стільки разів і так швидко, як захочу. Дякую, що прислухалися.</blockquote>
+        <figcaption><strong>Бен С.</strong> · Google Play <span class="review-note" data-orig="en">· перекладено з англійської</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Нарешті з’явився додаток для прихильників методу вивчення мов за Верою Ф. Біркенбіл. Чотири етапи методу реалізовано без спотворень і вишукано. Дуже зацікавлений і, головне, відкритий розробник. На дрібні «дитячі хвороби» можна спокійно закрити очі, особливо з огляду на те, що додаток постійно вдосконалюється. Бажаю додатку та розробнику великого успіху.</blockquote>
+        <figcaption><strong>Штефан С.</strong> · Google Play <span class="review-note" data-orig="de">· перекладено з німецької</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Я дуже рекомендую цей додаток. Він економить багато часу та значно прискорює вивчення мови 💯💥. Розробники дбають про те, щоб усе працювало як слід, і дуже швидко вирішують усі проблеми.</blockquote>
+        <figcaption><strong>Давід Дж.</strong> · Google Play <span class="review-note" data-orig="pl">· перекладено з польської</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> В’єтнамська</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Відгуки</p>
-    <h2 class="section-title">Що кажуть учні</h2>
-    <p class="section-subtitle">Справжні відгуки з App Store та Google Play.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Найкращий додаток як центральний ресурс для вивчення кількох іноземних мов. Метод Біркенбіля (тестувався на іспанській мові) тут реалізовано дуже добре: зрозуміло, послідовно та дійсно корисно у повсякденному житті — від розшифрування до активного мовлення. Особливо мене вразила зацікавленість розробника: на всі мої повідомлення про помилки реагували миттєво, і їх одразу виправляли. До того ж надзвичайно справедливий 30-денний пробний період — достатньо часу, щоб спокійно протестувати додаток. Однозначно рекомендую!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· перекладено з німецької</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Давно чекав на справжню реалізацію методу Біркенбіля і сподіваюся, що цей додаток значно покращить мої результати. Поки що все виглядає добре. Служба підтримки — на найвищому рівні.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· перекладено з німецької</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Чудовий інструмент для вивчення мов 🔥 Найбільше мені подобається, що тепер можна знайти безкоштовні електронні книги, які можна розшифрувати та прочитати мовою, яку вивчаєш! Після мого першого відгуку розробник зв’язався зі мною та врахував мої зауваження. Помилки виправлено, а нові функції роблять користування додатком набагато приємнішим. Завдяки новим опціям відтворення я можу виділяти окремі слова чи речення та відтворювати їх стільки разів і так швидко, як захочу. Дякую, що прислухалися.</blockquote>
-        <figcaption><strong>Бен С.</strong> · Google Play <span class="review-note" data-orig="en">· перекладено з англійської</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Нарешті з’явився додаток для прихильників методу вивчення мов за Верою Ф. Біркенбіл. Чотири етапи методу реалізовано без спотворень і вишукано. Дуже зацікавлений і, головне, відкритий розробник. На дрібні «дитячі хвороби» можна спокійно закрити очі, особливо з огляду на те, що додаток постійно вдосконалюється. Бажаю додатку та розробнику великого успіху.</blockquote>
-        <figcaption><strong>Штефан С.</strong> · Google Play <span class="review-note" data-orig="de">· перекладено з німецької</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Я дуже рекомендую цей додаток. Він економить багато часу та значно прискорює вивчення мови 💯💥. Розробники дбають про те, щоб усе працювало як слід, і дуже швидко вирішують усі проблеми.</blockquote>
-        <figcaption><strong>Давід Дж.</strong> · Google Play <span class="review-note" data-orig="pl">· перекладено з польської</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

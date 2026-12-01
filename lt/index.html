@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Atsiliepimai</p>
+    <h2 class="section-title">Ką sako besimokantieji</h2>
+    <p class="section-subtitle">Tikri atsiliepimai iš „App Store“ ir „Google Play“.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Geriausia programėlė, skirta kelioms užsienio kalboms mokytis. Birkenbihlio metodas (buvo išbandyta ispanų kalba) čia labai gerai įgyvendintas: suprantamas, nuoseklus ir tikrai pritaikomas kasdieniame gyvenime – nuo teksto supratimo iki aktyvaus kalbėjimo. Ypač mane sužavėjo kūrėjo atsidavimas: į visas mano pranešimus apie klaidas buvo nedelsiant sureaguota, ir jos buvo greitai ištaisytos. Be to, neįprastai sąžiningas 30 dienų bandomasis laikotarpis – pakankamai laiko ramiai išbandyti programą. Aiškiai rekomenduoju!</blockquote>
+        <figcaption><strong>Doc W.</strong> · „Google Play“ <span class="review-note" data-orig="de">· išversta iš vokiečių kalbos</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Jau seniai laukiau tikro Birkenbihlio metodo įgyvendinimo ir tikiuosi, kad ši programa žymiai pagerins mano pastangas. Kol kas viskas klostosi gerai. Pagalba vartotojams – puiki.</blockquote>
+        <figcaption><strong>Celt0203</strong> · „App Store“ <span class="review-note" data-orig="de">· išversta iš vokiečių kalbos</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Puikus kalbos mokymosi įrankis 🔥 Labiausiai man patinka tai, kad dabar galima rasti nemokamų elektroninių knygų, kurias galima iššifruoti ir skaityti tiksline kalba! Po mano pirmojo atsiliepimo susisiekė kūrėjas ir atsižvelgė į mano pastabas. Klaidos ištaisytos, o naujos funkcijos visą procesą padarė daug malonesnį. Naudodamasis naujomis atkūrimo parinktimis, galiu išskirti atskirus žodžius ar sakinius ir juos klausytis tiek kartų bei tokiu greičiu, kaip noriu. Ačiū, kad išklausėte.</blockquote>
+        <figcaption><strong>Ben S.</strong> · „Google Play“ <span class="review-note" data-orig="en">· išversta iš anglų kalbos</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Pagaliau programa, skirta Veros F. Birkenbihl kalbos mokymosi metodo gerbėjams. Keturi šio metodo žingsniai įgyvendinti autentiškai ir elegantiškai. Labai atsidavęs ir, svarbiausia, atviras kūrėjas. Į nedidelius pradinius trūkumus galima lengvai nekreipti dėmesio, ypač todėl, kad programėlė nuolat tobulinama. Linkiu programėlei ir kūrėjui didžiulės sėkmės.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · „Google Play“ <span class="review-note" data-orig="de">· išversta iš vokiečių kalbos</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Labai rekomenduoju šią programėlę. Ji sutaupo daug laiko ir žymiai pagreitina kalbų mokymąsi 💯💥. Kūrėjai rūpinasi, kad viskas veiktų tinkamai, ir labai greitai išsprendžia visas problemas.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · „Google Play“ <span class="review-note" data-orig="pl">· išversta iš lenkų kalbos</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> Vietnamo</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Atsiliepimai</p>
-    <h2 class="section-title">Ką sako besimokantieji</h2>
-    <p class="section-subtitle">Tikri atsiliepimai iš „App Store“ ir „Google Play“.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Geriausia programėlė, skirta kelioms užsienio kalboms mokytis. Birkenbihlio metodas (buvo išbandyta ispanų kalba) čia labai gerai įgyvendintas: suprantamas, nuoseklus ir tikrai pritaikomas kasdieniame gyvenime – nuo teksto supratimo iki aktyvaus kalbėjimo. Ypač mane sužavėjo kūrėjo atsidavimas: į visas mano pranešimus apie klaidas buvo nedelsiant sureaguota, ir jos buvo greitai ištaisytos. Be to, neįprastai sąžiningas 30 dienų bandomasis laikotarpis – pakankamai laiko ramiai išbandyti programą. Aiškiai rekomenduoju!</blockquote>
-        <figcaption><strong>Doc W.</strong> · „Google Play“ <span class="review-note" data-orig="de">· išversta iš vokiečių kalbos</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Jau seniai laukiau tikro Birkenbihlio metodo įgyvendinimo ir tikiuosi, kad ši programa žymiai pagerins mano pastangas. Kol kas viskas klostosi gerai. Pagalba vartotojams – puiki.</blockquote>
-        <figcaption><strong>Celt0203</strong> · „App Store“ <span class="review-note" data-orig="de">· išversta iš vokiečių kalbos</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Puikus kalbos mokymosi įrankis 🔥 Labiausiai man patinka tai, kad dabar galima rasti nemokamų elektroninių knygų, kurias galima iššifruoti ir skaityti tiksline kalba! Po mano pirmojo atsiliepimo susisiekė kūrėjas ir atsižvelgė į mano pastabas. Klaidos ištaisytos, o naujos funkcijos visą procesą padarė daug malonesnį. Naudodamasis naujomis atkūrimo parinktimis, galiu išskirti atskirus žodžius ar sakinius ir juos klausytis tiek kartų bei tokiu greičiu, kaip noriu. Ačiū, kad išklausėte.</blockquote>
-        <figcaption><strong>Ben S.</strong> · „Google Play“ <span class="review-note" data-orig="en">· išversta iš anglų kalbos</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Pagaliau programa, skirta Veros F. Birkenbihl kalbos mokymosi metodo gerbėjams. Keturi šio metodo žingsniai įgyvendinti autentiškai ir elegantiškai. Labai atsidavęs ir, svarbiausia, atviras kūrėjas. Į nedidelius pradinius trūkumus galima lengvai nekreipti dėmesio, ypač todėl, kad programėlė nuolat tobulinama. Linkiu programėlei ir kūrėjui didžiulės sėkmės.</blockquote>
-        <figcaption><strong>Stefan C.</strong> · „Google Play“ <span class="review-note" data-orig="de">· išversta iš vokiečių kalbos</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Labai rekomenduoju šią programėlę. Ji sutaupo daug laiko ir žymiai pagreitina kalbų mokymąsi 💯💥. Kūrėjai rūpinasi, kad viskas veiktų tinkamai, ir labai greitai išsprendžia visas problemas.</blockquote>
-        <figcaption><strong>Dawid J.</strong> · „Google Play“ <span class="review-note" data-orig="pl">· išversta iš lenkų kalbos</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

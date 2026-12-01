@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Críticas</p>
+    <h2 class="section-title">O que dizem os alunos</h2>
+    <p class="section-subtitle">Avaliações reais da App Store e do Google Play.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>A melhor aplicação como ponto central para várias línguas estrangeiras. O Método Birkenbihl (testei o espanhol) está aqui muito bem implementado: compreensível, coerente e realmente útil no dia a dia, desde a descodificação até à conversação ativa. Fiquei particularmente impressionado com o empenho do desenvolvedor: todas as minhas notificações de erros foram respondidas imediatamente e corrigidas sem demora. Além disso, o período de teste invulgarmente generoso de 30 dias – tempo suficiente para testar com calma. Recomendo vivamente!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· traduzido do alemão</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Há muito que esperava por uma implementação autêntica do Método Birkenbihl e espero que esta aplicação traga melhorias significativas aos meus esforços. Até agora, está a correr bem. O apoio ao utilizador é excelente.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· traduzido do alemão</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Uma ferramenta fantástica para aprender línguas 🔥 O que mais gosto é que agora é possível encontrar e-books gratuitos que se podem descodificar e ler na língua-alvo! Depois da minha primeira avaliação, o programador entrou em contacto comigo e teve em conta o meu feedback. Os erros foram corrigidos e há novas funcionalidades que tornam tudo muito mais agradável. Com as novas opções de reprodução, posso selecionar palavras ou frases individuais e reproduzi-las quantas vezes e à velocidade que quiser. Obrigado por me ouvirem.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· traduzido do inglês</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Finalmente, uma aplicação para os fãs do método de aprendizagem de línguas de Vera F. Birkenbihl. Os quatro passos do método são implementados de forma fiel e elegante. Um programador muito empenhado e, acima de tudo, aberto. É fácil ignorar algumas pequenas falhas iniciais, sobretudo porque a aplicação está a ser continuamente melhorada. Desejo muito sucesso à aplicação e ao programador.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· traduzido do alemão</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Recomendo vivamente esta aplicação. Poupa muito tempo e acelera significativamente a aprendizagem de línguas 💯💥. Os programadores certificam-se de que tudo funciona corretamente e resolvem todos os problemas muito rapidamente.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· traduzido do polaco</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> Vietnamita</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Críticas</p>
-    <h2 class="section-title">O que dizem os alunos</h2>
-    <p class="section-subtitle">Avaliações reais da App Store e do Google Play.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>A melhor aplicação como ponto central para várias línguas estrangeiras. O Método Birkenbihl (testei o espanhol) está aqui muito bem implementado: compreensível, coerente e realmente útil no dia a dia, desde a descodificação até à conversação ativa. Fiquei particularmente impressionado com o empenho do desenvolvedor: todas as minhas notificações de erros foram respondidas imediatamente e corrigidas sem demora. Além disso, o período de teste invulgarmente generoso de 30 dias – tempo suficiente para testar com calma. Recomendo vivamente!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· traduzido do alemão</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Há muito que esperava por uma implementação autêntica do Método Birkenbihl e espero que esta aplicação traga melhorias significativas aos meus esforços. Até agora, está a correr bem. O apoio ao utilizador é excelente.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· traduzido do alemão</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Uma ferramenta fantástica para aprender línguas 🔥 O que mais gosto é que agora é possível encontrar e-books gratuitos que se podem descodificar e ler na língua-alvo! Depois da minha primeira avaliação, o programador entrou em contacto comigo e teve em conta o meu feedback. Os erros foram corrigidos e há novas funcionalidades que tornam tudo muito mais agradável. Com as novas opções de reprodução, posso selecionar palavras ou frases individuais e reproduzi-las quantas vezes e à velocidade que quiser. Obrigado por me ouvirem.</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· traduzido do inglês</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Finalmente, uma aplicação para os fãs do método de aprendizagem de línguas de Vera F. Birkenbihl. Os quatro passos do método são implementados de forma fiel e elegante. Um programador muito empenhado e, acima de tudo, aberto. É fácil ignorar algumas pequenas falhas iniciais, sobretudo porque a aplicação está a ser continuamente melhorada. Desejo muito sucesso à aplicação e ao programador.</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· traduzido do alemão</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Recomendo vivamente esta aplicação. Poupa muito tempo e acelera significativamente a aprendizagem de línguas 💯💥. Os programadores certificam-se de que tudo funciona corretamente e resolvem todos os problemas muito rapidamente.</blockquote>
-        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· traduzido do polaco</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">리뷰</p>
+    <h2 class="section-title">학습자들의 후기</h2>
+    <p class="section-subtitle">앱 스토어와 구글 플레이의 실제 리뷰입니다.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>여러 외국어를 한곳에서 관리할 수 있는 최고의 앱입니다. 비르켄빌(Birkenbihl) 학습법(스페인어로 테스트함)이 이 앱에서 아주 훌륭하게 구현되어 있습니다: 이해하기 쉽고, 일관성이 있으며, 해독부터 능동적인 말하기에 이르기까지 일상생활에서 실제로 활용할 수 있습니다. 특히 개발자의 헌신적인 태도에 깊은 인상을 받았습니다. 제가 보고한 모든 오류에 즉시 대응해 주었고, 문제점도 신속히 해결해 주었습니다. 게다가 30일이라는 유례없이 넉넉한 체험 기간 덕분에 여유롭게 앱을 테스트해 볼 수 있었습니다. 강력히 추천합니다!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· 독일어에서 번역</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>오랫동안 비르켄빌(Birkenbihl) 방법론이 제대로 구현된 앱을 기다려 왔는데, 이 앱을 통해 제 학습 성과가 크게 향상되기를 기대합니다. 지금까지는 시작이 아주 좋습니다. 고객 지원도 최고입니다.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· 독일어에서 번역</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>언어 학습을 위한 훌륭한 도구입니다 🔥 가장 마음에 드는 점은 이제 목표 언어로 해독하고 읽을 수 있는 무료 전자책을 찾을 수 있다는 것입니다! 첫 리뷰를 올린 후 개발자가 연락을 주셨고, 제 피드백을 반영해 주셨습니다. 오류는 수정되었고, 전체적인 사용 경험을 훨씬 더 쾌적하게 만들어 주는 새로운 기능들도 추가되었습니다. 새로운 재생 옵션을 통해 개별 단어나 문장을 골라 제가 원하는 만큼 자주, 원하는 속도로 재생할 수 있습니다. 제 의견을 경청해 주셔서 감사합니다.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· 영어에서 번역</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>드디어 베라 F. 비르켄빌(Vera F. Birkenbihl)의 언어 학습법을 따르는 팬들을 위한 앱이 나왔습니다. 이 방법의 네 단계가 변함없이 우아하게 구현되어 있습니다. 매우 열정적이고 무엇보다도 열린 마음을 가진 개발자입니다. 사소한 초기 결함들은 크게 신경 쓰지 않아도 됩니다. 무엇보다도 앱이 지속적으로 개선되고 있기 때문이죠. 이 앱과 개발자분께 큰 성공을 기원합니다.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· 독일어에서 번역</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>이 앱을 강력히 추천합니다. 시간을 많이 절약해 주고 언어 학습 속도를 확실히 높여줍니다 💯💥. 개발자들은 모든 기능이 제대로 작동하도록 신경을 쓰며, 문제가 생기면 매우 신속하게 해결해 줍니다.</blockquote>
+        <figcaption><strong>다비드 J.</strong> · Google Play <span class="review-note" data-orig="pl">· 폴란드어에서 번역</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> 베트남어</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">리뷰</p>
-    <h2 class="section-title">학습자들의 후기</h2>
-    <p class="section-subtitle">앱 스토어와 구글 플레이의 실제 리뷰입니다.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>여러 외국어를 한곳에서 관리할 수 있는 최고의 앱입니다. 비르켄빌(Birkenbihl) 학습법(스페인어로 테스트함)이 이 앱에서 아주 훌륭하게 구현되어 있습니다: 이해하기 쉽고, 일관성이 있으며, 해독부터 능동적인 말하기에 이르기까지 일상생활에서 실제로 활용할 수 있습니다. 특히 개발자의 헌신적인 태도에 깊은 인상을 받았습니다. 제가 보고한 모든 오류에 즉시 대응해 주었고, 문제점도 신속히 해결해 주었습니다. 게다가 30일이라는 유례없이 넉넉한 체험 기간 덕분에 여유롭게 앱을 테스트해 볼 수 있었습니다. 강력히 추천합니다!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· 독일어에서 번역</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>오랫동안 비르켄빌(Birkenbihl) 방법론이 제대로 구현된 앱을 기다려 왔는데, 이 앱을 통해 제 학습 성과가 크게 향상되기를 기대합니다. 지금까지는 시작이 아주 좋습니다. 고객 지원도 최고입니다.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· 독일어에서 번역</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>언어 학습을 위한 훌륭한 도구입니다 🔥 가장 마음에 드는 점은 이제 목표 언어로 해독하고 읽을 수 있는 무료 전자책을 찾을 수 있다는 것입니다! 첫 리뷰를 올린 후 개발자가 연락을 주셨고, 제 피드백을 반영해 주셨습니다. 오류는 수정되었고, 전체적인 사용 경험을 훨씬 더 쾌적하게 만들어 주는 새로운 기능들도 추가되었습니다. 새로운 재생 옵션을 통해 개별 단어나 문장을 골라 제가 원하는 만큼 자주, 원하는 속도로 재생할 수 있습니다. 제 의견을 경청해 주셔서 감사합니다.</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· 영어에서 번역</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>드디어 베라 F. 비르켄빌(Vera F. Birkenbihl)의 언어 학습법을 따르는 팬들을 위한 앱이 나왔습니다. 이 방법의 네 단계가 변함없이 우아하게 구현되어 있습니다. 매우 열정적이고 무엇보다도 열린 마음을 가진 개발자입니다. 사소한 초기 결함들은 크게 신경 쓰지 않아도 됩니다. 무엇보다도 앱이 지속적으로 개선되고 있기 때문이죠. 이 앱과 개발자분께 큰 성공을 기원합니다.</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· 독일어에서 번역</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>이 앱을 강력히 추천합니다. 시간을 많이 절약해 주고 언어 학습 속도를 확실히 높여줍니다 💯💥. 개발자들은 모든 기능이 제대로 작동하도록 신경을 쓰며, 문제가 생기면 매우 신속하게 해결해 줍니다.</blockquote>
-        <figcaption><strong>다비드 J.</strong> · Google Play <span class="review-note" data-orig="pl">· 폴란드어에서 번역</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

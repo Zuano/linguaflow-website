@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Ulasan</p>
+    <h2 class="section-title">Inilah yang dikatakan para pelajar</h2>
+    <p class="section-subtitle">Ulasan asli dari App Store dan Google Play.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Aplikasi terbaik sebagai pusat pembelajaran untuk berbagai bahasa asing. Metode Birkenbihl (yang telah diuji pada bahasa Spanyol) diterapkan dengan sangat baik di sini: mudah dipahami, konsisten, dan benar-benar dapat digunakan dalam kehidupan sehari-hari, mulai dari mendekodekan hingga berbicara secara aktif. Yang sangat mengesankan bagi saya adalah dedikasi pengembangnya: Semua laporan kesalahan yang saya kirimkan langsung ditanggapi dan segera diperbaiki. Ditambah lagi dengan masa uji coba 30 hari yang sangat adil – waktu yang cukup untuk menguji aplikasi ini dengan tenang. Sangat direkomendasikan!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· diterjemahkan dari bahasa Jerman</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Sudah lama saya menantikan penerapan Metode Birkenbihl yang sesungguhnya dan berharap aplikasi ini dapat memberikan peningkatan yang signifikan dalam upaya belajar saya. Sejauh ini, aplikasinya berjalan dengan baik. Layanan dukungannya luar biasa.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· diterjemahkan dari bahasa Jerman</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Alat yang luar biasa untuk belajar bahasa 🔥 Yang paling saya sukai adalah kini tersedia e-book gratis yang bisa saya baca dan pahami dalam bahasa target! Setelah ulasan pertama saya, pengembang menghubungi saya dan mendengarkan masukan saya. Kesalahan-kesalahan telah diperbaiki dan ada fitur-fitur baru yang membuat pengalaman belajar jadi jauh lebih menyenangkan. Dengan opsi pemutaran baru, saya bisa memilih kata atau kalimat tertentu dan memutarnya sesering dan secepat yang saya mau. Terima kasih telah mendengarkan.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· diterjemahkan dari bahasa Inggris</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Akhirnya ada aplikasi untuk penggemar metode pembelajaran bahasa menurut Vera F. Birkenbihl. Keempat langkah metode tersebut diterapkan dengan tepat dan elegan. Pengembangnya sangat bersemangat dan, yang terpenting, terbuka. Masalah-masalah kecil pada tahap awal dapat dengan mudah diabaikan, terutama karena aplikasi ini terus ditingkatkan. Saya berharap aplikasi ini dan pengembangnya meraih kesuksesan besar.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· diterjemahkan dari bahasa Jerman</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Saya sangat merekomendasikan aplikasi ini. Aplikasi ini menghemat banyak waktu dan mempercepat proses belajar bahasa secara signifikan 💯💥. Para pengembang memastikan semuanya berfungsi dengan baik, dan menyelesaikan semua masalah dengan sangat cepat.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· diterjemahkan dari bahasa Polandia</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> Bahasa Vietnam</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Ulasan</p>
-    <h2 class="section-title">Inilah yang dikatakan para pelajar</h2>
-    <p class="section-subtitle">Ulasan asli dari App Store dan Google Play.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Aplikasi terbaik sebagai pusat pembelajaran untuk berbagai bahasa asing. Metode Birkenbihl (yang telah diuji pada bahasa Spanyol) diterapkan dengan sangat baik di sini: mudah dipahami, konsisten, dan benar-benar dapat digunakan dalam kehidupan sehari-hari, mulai dari mendekodekan hingga berbicara secara aktif. Yang sangat mengesankan bagi saya adalah dedikasi pengembangnya: Semua laporan kesalahan yang saya kirimkan langsung ditanggapi dan segera diperbaiki. Ditambah lagi dengan masa uji coba 30 hari yang sangat adil – waktu yang cukup untuk menguji aplikasi ini dengan tenang. Sangat direkomendasikan!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· diterjemahkan dari bahasa Jerman</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Sudah lama saya menantikan penerapan Metode Birkenbihl yang sesungguhnya dan berharap aplikasi ini dapat memberikan peningkatan yang signifikan dalam upaya belajar saya. Sejauh ini, aplikasinya berjalan dengan baik. Layanan dukungannya luar biasa.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· diterjemahkan dari bahasa Jerman</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Alat yang luar biasa untuk belajar bahasa 🔥 Yang paling saya sukai adalah kini tersedia e-book gratis yang bisa saya baca dan pahami dalam bahasa target! Setelah ulasan pertama saya, pengembang menghubungi saya dan mendengarkan masukan saya. Kesalahan-kesalahan telah diperbaiki dan ada fitur-fitur baru yang membuat pengalaman belajar jadi jauh lebih menyenangkan. Dengan opsi pemutaran baru, saya bisa memilih kata atau kalimat tertentu dan memutarnya sesering dan secepat yang saya mau. Terima kasih telah mendengarkan.</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· diterjemahkan dari bahasa Inggris</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Akhirnya ada aplikasi untuk penggemar metode pembelajaran bahasa menurut Vera F. Birkenbihl. Keempat langkah metode tersebut diterapkan dengan tepat dan elegan. Pengembangnya sangat bersemangat dan, yang terpenting, terbuka. Masalah-masalah kecil pada tahap awal dapat dengan mudah diabaikan, terutama karena aplikasi ini terus ditingkatkan. Saya berharap aplikasi ini dan pengembangnya meraih kesuksesan besar.</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· diterjemahkan dari bahasa Jerman</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Saya sangat merekomendasikan aplikasi ini. Aplikasi ini menghemat banyak waktu dan mempercepat proses belajar bahasa secara signifikan 💯💥. Para pengembang memastikan semuanya berfungsi dengan baik, dan menyelesaikan semua masalah dengan sangat cepat.</blockquote>
-        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· diterjemahkan dari bahasa Polandia</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->
