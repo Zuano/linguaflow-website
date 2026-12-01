@@ -970,16 +970,32 @@ p  { color: var(--gray-600); }
   font-size: .85rem;
   color: rgba(255,255,255,.5);
 }
+/* Round social buttons, brand colour on hover / Runde Social-Knöpfe, Markenfarbe beim Darüberfahren */
 .social-links {
   display: flex;
-  gap: 16px;
+  gap: 12px;
 }
 .social-links a {
-  color: rgba(255,255,255,.5);
-  font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.14);
+  color: rgba(255,255,255,.85);
   transition: var(--transition);
 }
-.social-links a:hover { color: var(--teal); }
+.social-links a svg { width: 24px; height: 24px; }
+.social-links a:hover,
+.social-links a:focus-visible { color: #fff; transform: translateY(-2px); border-color: transparent; }
+.social-links a.sl-youtube:hover,
+.social-links a.sl-youtube:focus-visible { background: #ff0000; }
+.social-links a.sl-instagram:hover,
+.social-links a.sl-instagram:focus-visible { background: linear-gradient(45deg, #f9ce34, #ee2a7b 55%, #6228d7); }
+.social-links a.sl-facebook:hover,
+.social-links a.sl-facebook:focus-visible { background: #1877f2; }
 
 /* --- Subpage Layout --- */
 .page-header {
