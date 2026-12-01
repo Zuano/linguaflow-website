@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Reviews</p>
+    <h2 class="section-title">What learners say</h2>
+    <p class="section-subtitle">Genuine reviews from the App Store and Google Play.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>The best app as a central hub for several foreign languages. The Birkenbihl Method (I tested it with Spanish) is very well implemented here: clear, consistent and genuinely useful in everyday life, from decoding to active speaking. I was particularly impressed by the developer’s commitment: they responded immediately to all my bug reports and fixed them straight away. Added to this is the unusually generous 30-day trial period – plenty of time to test it at your leisure. Highly recommended!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· translated from German</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>I’ve been waiting a long time for a proper implementation of the Birkenbihl method and hope this app will bring significant improvements to my learning. It’s off to a good start so far. The support is top-notch.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· translated from German</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>A great language learning tool 🔥 My favourite part is that you can now find free ebooks to decode and read in your target language! After my first review the creator got in contact and listened to my feedback, they have now fixed the bugs and added more features that make the whole experience so much more pleasant. The new playback options allow me to single out words or phrases and playback as many times as I like at whatever speed I like. Thank you for listening.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· translated from English</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>At last, an app for fans of Vera F. Birkenbihl’s language learning method. The four steps of the method are implemented faithfully and elegantly. A very dedicated and, above all, open-minded developer. You can easily overlook a few minor teething problems, especially as the app is constantly being improved. I wish the app and the developer every success.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· translated from German</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>I can highly recommend this app. It saves a lot of time and significantly speeds up language learning 💯💥. The developers make sure everything works properly and resolve any issues very quickly.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· translated from Polish</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> Vietnamese</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Reviews</p>
-    <h2 class="section-title">What learners say</h2>
-    <p class="section-subtitle">Genuine reviews from the App Store and Google Play.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>The best app as a central hub for several foreign languages. The Birkenbihl Method (I tested it with Spanish) is very well implemented here: clear, consistent and genuinely useful in everyday life, from decoding to active speaking. I was particularly impressed by the developer’s commitment: they responded immediately to all my bug reports and fixed them straight away. Added to this is the unusually generous 30-day trial period – plenty of time to test it at your leisure. Highly recommended!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· translated from German</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>I’ve been waiting a long time for a proper implementation of the Birkenbihl method and hope this app will bring significant improvements to my learning. It’s off to a good start so far. The support is top-notch.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· translated from German</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>A great language learning tool 🔥 My favourite part is that you can now find free ebooks to decode and read in your target language! After my first review the creator got in contact and listened to my feedback, they have now fixed the bugs and added more features that make the whole experience so much more pleasant. The new playback options allow me to single out words or phrases and playback as many times as I like at whatever speed I like. Thank you for listening.</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· translated from English</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>At last, an app for fans of Vera F. Birkenbihl’s language learning method. The four steps of the method are implemented faithfully and elegantly. A very dedicated and, above all, open-minded developer. You can easily overlook a few minor teething problems, especially as the app is constantly being improved. I wish the app and the developer every success.</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· translated from German</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>I can highly recommend this app. It saves a lot of time and significantly speeds up language learning 💯💥. The developers make sure everything works properly and resolve any issues very quickly.</blockquote>
-        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· translated from Polish</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

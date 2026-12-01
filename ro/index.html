@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Recenzii</p>
+    <h2 class="section-title">Ce spun cursanții</h2>
+    <p class="section-subtitle">Recenzii autentice din App Store și Google Play.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Cea mai bună aplicație ca punct central pentru mai multe limbi străine. Metoda Birkenbihl (testată în cazul limbii spaniole) este foarte bine pusă în practică aici: ușor de înțeles, consecventă și cu adevărat utilă în viața de zi cu zi, de la decodificare până la vorbirea activă. M-a impresionat în mod special angajamentul dezvoltatorului: s-a reacționat imediat la toate raportările mele de erori, iar acestea au fost remediate fără întârziere. La aceasta se adaugă perioada de testare neobișnuit de generoasă de 30 de zile – suficient timp pentru a testa aplicația în liniște. Recomand cu încredere!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· tradus din limba germană</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Așteptam de mult timp o punere în practică autentică a metodei Birkenbihl și sper ca această aplicație să-mi aducă îmbunătățiri semnificative în eforturile mele. Până acum, totul arată bine. Asistența este excelentă.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· tradus din germană</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Un instrument excelent pentru învățarea limbilor străine 🔥 Cel mai mult îmi place faptul că acum poți găsi cărți electronice gratuite pe care le poți decoda și citi în limba țintă! După prima mea recenzie, dezvoltatorul m-a contactat și mi-a ascultat feedback-ul. Erorile au fost remediate și au apărut funcții noi care fac totul mult mai plăcut. Cu noile opțiuni de redare, pot selecta cuvinte sau propoziții individuale și le pot reda de câte ori și cât de repede doresc. Mulțumesc că m-ați ascultat.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· tradus din engleză</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>În sfârșit, o aplicație pentru fanii metodei de învățare a limbilor străine a Verei F. Birkenbihl. Cele patru etape ale metodei sunt puse în practică fidel și elegant. Dezvoltator foarte dedicat și, mai ales, deschis la dialog. Se poate trece cu ușurință cu vederea peste micile probleme inițiale, mai ales că aplicația este îmbunătățită continuu. Le urez mult succes aplicației și dezvoltatorului.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· tradus din germană</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Recomand cu căldură această aplicație. Economisește mult timp și accelerează semnificativ învățarea limbilor străine 💯💥. Dezvoltatorii se asigură că totul funcționează corect și rezolvă toate problemele foarte repede.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· tradus din poloneză</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> Vietnameză</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Recenzii</p>
-    <h2 class="section-title">Ce spun cursanții</h2>
-    <p class="section-subtitle">Recenzii autentice din App Store și Google Play.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Cea mai bună aplicație ca punct central pentru mai multe limbi străine. Metoda Birkenbihl (testată în cazul limbii spaniole) este foarte bine pusă în practică aici: ușor de înțeles, consecventă și cu adevărat utilă în viața de zi cu zi, de la decodificare până la vorbirea activă. M-a impresionat în mod special angajamentul dezvoltatorului: s-a reacționat imediat la toate raportările mele de erori, iar acestea au fost remediate fără întârziere. La aceasta se adaugă perioada de testare neobișnuit de generoasă de 30 de zile – suficient timp pentru a testa aplicația în liniște. Recomand cu încredere!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· tradus din limba germană</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Așteptam de mult timp o punere în practică autentică a metodei Birkenbihl și sper ca această aplicație să-mi aducă îmbunătățiri semnificative în eforturile mele. Până acum, totul arată bine. Asistența este excelentă.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· tradus din germană</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Un instrument excelent pentru învățarea limbilor străine 🔥 Cel mai mult îmi place faptul că acum poți găsi cărți electronice gratuite pe care le poți decoda și citi în limba țintă! După prima mea recenzie, dezvoltatorul m-a contactat și mi-a ascultat feedback-ul. Erorile au fost remediate și au apărut funcții noi care fac totul mult mai plăcut. Cu noile opțiuni de redare, pot selecta cuvinte sau propoziții individuale și le pot reda de câte ori și cât de repede doresc. Mulțumesc că m-ați ascultat.</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· tradus din engleză</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>În sfârșit, o aplicație pentru fanii metodei de învățare a limbilor străine a Verei F. Birkenbihl. Cele patru etape ale metodei sunt puse în practică fidel și elegant. Dezvoltator foarte dedicat și, mai ales, deschis la dialog. Se poate trece cu ușurință cu vederea peste micile probleme inițiale, mai ales că aplicația este îmbunătățită continuu. Le urez mult succes aplicației și dezvoltatorului.</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· tradus din germană</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Recomand cu căldură această aplicație. Economisește mult timp și accelerează semnificativ învățarea limbilor străine 💯💥. Dezvoltatorii se asigură că totul funcționează corect și rezolvă toate problemele foarte repede.</blockquote>
-        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· tradus din poloneză</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

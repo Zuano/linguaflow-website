@@ -318,6 +318,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Yorumlar</p>
+    <h2 class="section-title">Öğrencilerin Yorumları</h2>
+    <p class="section-subtitle">App Store ve Google Play'den gerçek yorumlar.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Birden fazla yabancı dil için merkezi bir platform olarak en iyi uygulama. Birkenbihl Yöntemi (İspanyolca üzerinde test edildi) burada çok iyi uygulanmış: anlaşılır, tutarlı ve günlük hayatta gerçekten kullanışlı, kod çözmeden aktif konuşmaya kadar. Geliştiricinin özverisi beni özellikle etkiledi: Tüm hata bildirimlerime anında yanıt verildi ve sorunlar derhal giderildi. Buna ek olarak, 30 günlük olağanüstü cömert deneme süresi – uygulamayı rahatça test etmek için yeterli bir süre. Kesinlikle tavsiye ederim!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· Almancadan çevrilmiştir</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Uzun zamandır Birkenbihl yönteminin gerçek bir uygulamasını bekliyordum ve bu uygulama sayesinde çabalarımda belirgin gelişmeler elde etmeyi umuyorum. Şu ana kadar iyi gidiyor. Destek hizmeti mükemmel.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· Almancadan çevrilmiştir</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Dil öğrenmek için harika bir araç 🔥 En çok hoşuma giden şey, artık hedef dilinizde çözüp okuyabileceğiniz ücretsiz e-kitaplar bulabilmeniz! İlk yorumumdan sonra geliştirici benimle iletişime geçti ve geri bildirimlerimi dikkate aldı. Hatalar giderildi ve uygulamayı çok daha keyifli hale getiren yeni özellikler eklendi. Yeni çalma seçenekleri sayesinde tek tek kelimeleri veya cümleleri seçip istediğim sıklıkta ve hızda dinleyebiliyorum. Dinlediğiniz için teşekkürler.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· İngilizceden çevrilmiştir</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Nihayet Vera F. Birkenbihl’in dil öğrenme yönteminin hayranları için bir uygulama. Yöntemin dört adımı, orijinaline sadık kalınarak ve zarif bir şekilde uygulamaya geçirilmiş. Çok ilgili ve özellikle de açık fikirli bir geliştirici. Küçük başlangıç sorunları kolayca göz ardı edilebilir, özellikle de uygulama sürekli olarak geliştirildiği için. Uygulamaya ve geliştiriciye büyük başarılar diliyorum.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· Almancadan çevrilmiştir</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Bu uygulamayı şiddetle tavsiye ederim. Çok zaman kazandırıyor ve dil öğrenmeyi önemli ölçüde hızlandırıyor 💯💥. Geliştiriciler her şeyin doğru çalıştığından emin oluyorlar ve tüm sorunları çok hızlı bir şekilde çözüyorlar.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· Lehçe'den çevrilmiştir</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -554,55 +603,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> Vietnamca</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Yorumlar</p>
-    <h2 class="section-title">Öğrencilerin Yorumları</h2>
-    <p class="section-subtitle">App Store ve Google Play'den gerçek yorumlar.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Birden fazla yabancı dil için merkezi bir platform olarak en iyi uygulama. Birkenbihl Yöntemi (İspanyolca üzerinde test edildi) burada çok iyi uygulanmış: anlaşılır, tutarlı ve günlük hayatta gerçekten kullanışlı, kod çözmeden aktif konuşmaya kadar. Geliştiricinin özverisi beni özellikle etkiledi: Tüm hata bildirimlerime anında yanıt verildi ve sorunlar derhal giderildi. Buna ek olarak, 30 günlük olağanüstü cömert deneme süresi – uygulamayı rahatça test etmek için yeterli bir süre. Kesinlikle tavsiye ederim!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· Almancadan çevrilmiştir</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Uzun zamandır Birkenbihl yönteminin gerçek bir uygulamasını bekliyordum ve bu uygulama sayesinde çabalarımda belirgin gelişmeler elde etmeyi umuyorum. Şu ana kadar iyi gidiyor. Destek hizmeti mükemmel.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· Almancadan çevrilmiştir</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Dil öğrenmek için harika bir araç 🔥 En çok hoşuma giden şey, artık hedef dilinizde çözüp okuyabileceğiniz ücretsiz e-kitaplar bulabilmeniz! İlk yorumumdan sonra geliştirici benimle iletişime geçti ve geri bildirimlerimi dikkate aldı. Hatalar giderildi ve uygulamayı çok daha keyifli hale getiren yeni özellikler eklendi. Yeni çalma seçenekleri sayesinde tek tek kelimeleri veya cümleleri seçip istediğim sıklıkta ve hızda dinleyebiliyorum. Dinlediğiniz için teşekkürler.</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· İngilizceden çevrilmiştir</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Nihayet Vera F. Birkenbihl’in dil öğrenme yönteminin hayranları için bir uygulama. Yöntemin dört adımı, orijinaline sadık kalınarak ve zarif bir şekilde uygulamaya geçirilmiş. Çok ilgili ve özellikle de açık fikirli bir geliştirici. Küçük başlangıç sorunları kolayca göz ardı edilebilir, özellikle de uygulama sürekli olarak geliştirildiği için. Uygulamaya ve geliştiriciye büyük başarılar diliyorum.</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· Almancadan çevrilmiştir</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Bu uygulamayı şiddetle tavsiye ederim. Çok zaman kazandırıyor ve dil öğrenmeyi önemli ölçüde hızlandırıyor 💯💥. Geliştiriciler her şeyin doğru çalıştığından emin oluyorlar ve tüm sorunları çok hızlı bir şekilde çözüyorlar.</blockquote>
-        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· Lehçe'den çevrilmiştir</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

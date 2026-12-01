@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">评论</p>
+    <h2 class="section-title">学员评价</h2>
+    <p class="section-subtitle">来自App Store和Google Play的真实评价。</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>作为多门外语学习的中央枢纽，这款应用堪称最佳。Birkenbihl 教学法（测试语言为西班牙语）在此得到了极佳的实践：通俗易懂、逻辑严谨，且从解码到主动口语，在日常生活中真正实用。 开发者展现出的敬业精神给我留下了特别深刻的印象：我提交的所有错误报告都得到了即时响应，问题也迅速得到了解决。此外，30天的试用期非常慷慨——这段时间足够让人从容地进行测试。强烈推荐！</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· 译自德语</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>我期待真正落实比尔肯比尔教学法已经很久了，希望这款应用能让我的学习成效显著提升。目前来看，使用体验很不错。客服支持非常棒。</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· 译自德语</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>一款绝佳的语言学习工具 🔥 我最喜欢的是，现在可以找到免费的电子书，用目标语言进行解码和阅读！在我发表第一篇评论后，开发者主动联系了我，并采纳了我的反馈。 错误已修复，还新增了一些功能，让整个学习体验变得更加舒适。借助新的播放选项，我可以单独挑选单词或句子，并按照自己的意愿反复播放、调整播放速度。感谢你们的倾听。</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· 译自英文</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>终于有一款专为维拉·F·比肯比尔（Vera F. Birkenbihl）语言学习法爱好者打造的应用了。该方法的四个步骤得到了原汁原味且优雅的实现。开发者非常投入，而且最重要的是非常开放。 一些初期的小问题完全可以忽略不计，尤其是因为该应用正在持续优化。祝愿这款应用和开发者取得巨大成功。</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· 译自德语</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>我强烈推荐这款应用。它能节省大量时间，并显著加快语言学习进度 💯💥。开发者们非常注重确保一切正常运行，并能迅速解决所有问题。</blockquote>
+        <figcaption><strong>达维德·J.</strong> · Google Play <span class="review-note" data-orig="pl">· 译自波兰语</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> 越南语</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">评论</p>
-    <h2 class="section-title">学员评价</h2>
-    <p class="section-subtitle">来自App Store和Google Play的真实评价。</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>作为多门外语学习的中央枢纽，这款应用堪称最佳。Birkenbihl 教学法（测试语言为西班牙语）在此得到了极佳的实践：通俗易懂、逻辑严谨，且从解码到主动口语，在日常生活中真正实用。 开发者展现出的敬业精神给我留下了特别深刻的印象：我提交的所有错误报告都得到了即时响应，问题也迅速得到了解决。此外，30天的试用期非常慷慨——这段时间足够让人从容地进行测试。强烈推荐！</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· 译自德语</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>我期待真正落实比尔肯比尔教学法已经很久了，希望这款应用能让我的学习成效显著提升。目前来看，使用体验很不错。客服支持非常棒。</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· 译自德语</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>一款绝佳的语言学习工具 🔥 我最喜欢的是，现在可以找到免费的电子书，用目标语言进行解码和阅读！在我发表第一篇评论后，开发者主动联系了我，并采纳了我的反馈。 错误已修复，还新增了一些功能，让整个学习体验变得更加舒适。借助新的播放选项，我可以单独挑选单词或句子，并按照自己的意愿反复播放、调整播放速度。感谢你们的倾听。</blockquote>
-        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· 译自英文</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>终于有一款专为维拉·F·比肯比尔（Vera F. Birkenbihl）语言学习法爱好者打造的应用了。该方法的四个步骤得到了原汁原味且优雅的实现。开发者非常投入，而且最重要的是非常开放。 一些初期的小问题完全可以忽略不计，尤其是因为该应用正在持续优化。祝愿这款应用和开发者取得巨大成功。</blockquote>
-        <figcaption><strong>Stefan C.</strong> · Google Play <span class="review-note" data-orig="de">· 译自德语</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>我强烈推荐这款应用。它能节省大量时间，并显著加快语言学习进度 💯💥。开发者们非常注重确保一切正常运行，并能迅速解决所有问题。</blockquote>
-        <figcaption><strong>达维德·J.</strong> · Google Play <span class="review-note" data-orig="pl">· 译自波兰语</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->

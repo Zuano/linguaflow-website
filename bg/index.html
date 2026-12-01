@@ -320,6 +320,55 @@
   </div>
 </section>
 
+<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
+<section class="reviews" id="rezensionen">
+  <div class="container text-center">
+    <p class="section-label">Отзиви</p>
+    <h2 class="section-title">Какво казват учещите</h2>
+    <p class="section-subtitle">Истински отзиви от App Store и Google Play.</p>
+  </div>
+  <div class="reviews-marquee">
+    <div class="reviews-track">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Най-доброто приложение като централен център за няколко чужди езика. Методът на Биркенбил (тестван е испанският) е много добре приложен тук: разбираем, последователен и наистина полезен в ежедневието, от декодиране до активно говорене. Особено ме впечатли ангажираността на разработчика: на всички мои съобщения за грешки беше реагирано незабавно и те бяха отстранени веднага. Към това се добавя и необичайно щедрата 30-дневна пробна версия – достатъчно време, за да я изпробвам на спокойствие. Категорично я препоръчвам!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· преведено от немски</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Отдавна чаках истинска реализация на метода на Биркенбил и се надявам, че с това приложение ще постигна значителни подобрения в усилията си. Досега всичко изглежда добре. Поддръжката е на върха.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· преведено от немски</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Страхотен инструмент за изучаване на езици 🔥 Най-много ми харесва, че сега може да се намерят безплатни електронни книги, които да се „декодират“ и четат на целевия език! След първия ми отзив разработчикът се свърза с мен и се вслуша в обратната ми връзка. Грешките са отстранени и има нови функции, които правят цялото преживяване много по-приятно. С новите опции за възпроизвеждане мога да избирам отделни думи или изречения и да ги възпроизвеждам толкова често и толкова бързо, колкото искам. Благодаря, че ме изслушахте.</blockquote>
+        <figcaption><strong>Бен С.</strong> · Google Play <span class="review-note" data-orig="en">· преведено от английски</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Най-накрая приложение за феновете на метода за изучаване на езици на Вера Ф. Биркенбил. Четирите стъпки на метода са реализирани автентично и елегантно. Много ангажиран и преди всичко отворен разработчик. Може лесно да се пренебрегнат някои дребни начални проблеми, особено защото приложението се подобрява непрекъснато. Пожелавам голям успех на приложението и на разработчика.</blockquote>
+        <figcaption><strong>Стефан С.</strong> · Google Play <span class="review-note" data-orig="de">· преведено от немски</span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Мога да препоръчам това приложение горещо. То спестява много време и значително ускорява изучаването на езици 💯💥. Разработчиците се грижат всичко да функционира правилно и решават всички проблеми много бързо.</blockquote>
+        <figcaption><strong>Давид Й.</strong> · Google Play <span class="review-note" data-orig="pl">· преведено от полски</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script>
+    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        track.appendChild(copy);
+      });
+    })();
+  </script>
+</section>
+
 <!-- Problem / Solution -->
 <section class="problem-solution">
   <div class="container text-center">
@@ -556,55 +605,6 @@
       <div class="lang-chip"><span class="flag">🇻🇳</span> Виетнамски</div>
     </div>
   </div>
-</section>
-
-<!-- Reviews / Rezensionen (shown with each reviewer's permission / mit Zustimmung der Rezensenten) -->
-<section class="reviews" id="rezensionen">
-  <div class="container text-center">
-    <p class="section-label">Отзиви</p>
-    <h2 class="section-title">Какво казват учещите</h2>
-    <p class="section-subtitle">Истински отзиви от App Store и Google Play.</p>
-  </div>
-  <div class="reviews-marquee">
-    <div class="reviews-track">
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Най-доброто приложение като централен център за няколко чужди езика. Методът на Биркенбил (тестван е испанският) е много добре приложен тук: разбираем, последователен и наистина полезен в ежедневието, от декодиране до активно говорене. Особено ме впечатли ангажираността на разработчика: на всички мои съобщения за грешки беше реагирано незабавно и те бяха отстранени веднага. Към това се добавя и необичайно щедрата 30-дневна пробна версия – достатъчно време, за да я изпробвам на спокойствие. Категорично я препоръчвам!</blockquote>
-        <figcaption><strong>Doc W.</strong> · Google Play <span class="review-note" data-orig="de">· преведено от немски</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Отдавна чаках истинска реализация на метода на Биркенбил и се надявам, че с това приложение ще постигна значителни подобрения в усилията си. Досега всичко изглежда добре. Поддръжката е на върха.</blockquote>
-        <figcaption><strong>Celt0203</strong> · App Store <span class="review-note" data-orig="de">· преведено от немски</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Страхотен инструмент за изучаване на езици 🔥 Най-много ми харесва, че сега може да се намерят безплатни електронни книги, които да се „декодират“ и четат на целевия език! След първия ми отзив разработчикът се свърза с мен и се вслуша в обратната ми връзка. Грешките са отстранени и има нови функции, които правят цялото преживяване много по-приятно. С новите опции за възпроизвеждане мога да избирам отделни думи или изречения и да ги възпроизвеждам толкова често и толкова бързо, колкото искам. Благодаря, че ме изслушахте.</blockquote>
-        <figcaption><strong>Бен С.</strong> · Google Play <span class="review-note" data-orig="en">· преведено от английски</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Най-накрая приложение за феновете на метода за изучаване на езици на Вера Ф. Биркенбил. Четирите стъпки на метода са реализирани автентично и елегантно. Много ангажиран и преди всичко отворен разработчик. Може лесно да се пренебрегнат някои дребни начални проблеми, особено защото приложението се подобрява непрекъснато. Пожелавам голям успех на приложението и на разработчика.</blockquote>
-        <figcaption><strong>Стефан С.</strong> · Google Play <span class="review-note" data-orig="de">· преведено от немски</span></figcaption>
-      </figure>
-      <figure class="review-card">
-        <div class="review-stars" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Мога да препоръчам това приложение горещо. То спестява много време и значително ускорява изучаването на езици 💯💥. Разработчиците се грижат всичко да функционира правилно и решават всички проблеми много бързо.</blockquote>
-        <figcaption><strong>Давид Й.</strong> · Google Play <span class="review-note" data-orig="pl">· преведено от полски</span></figcaption>
-      </figure>
-    </div>
-  </div>
-  <script>
-    // Duplicate the cards once so the band loops without a gap / Karten einmal verdoppeln, damit das Band lückenlos läuft
-    (function () {
-      var track = document.querySelector('.reviews-track');
-      Array.prototype.slice.call(track.children).forEach(function (card) {
-        var copy = card.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        track.appendChild(copy);
-      });
-    })();
-  </script>
 </section>
 
 <!-- Pricing / Preise -->
