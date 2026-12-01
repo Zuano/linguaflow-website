@@ -406,6 +406,32 @@
     <p class="section-label">O método</p>
     <h2 class="section-title">Em 4 passos para uma nova língua</h2>
     <p class="section-subtitle">Inspirado no Método Birkenbihl, o LinguaFlow aproveita a forma como o teu cérebro assimila naturalmente as línguas – tal como aprendeste a tua língua materna quando eras criança.</p>
+    <!-- Explainer carousel, German page only until slides exist per language / Erklär-Karussell, vorerst nur DE -->
+    <div class="method-carousel" hidden>
+      <div class="mc-track">
+        <img src="/img/karussell/schritt-2.jpg" width="900" height="1125" loading="lazy" alt="Lernkurve: erst langsam, dann geht es plötzlich schnell. Vier Punkte markieren die vier Schritte.">
+        <img src="/img/karussell/schritt-3.jpg" width="900" height="1125" loading="lazy" alt="Schritt 1, Dekodieren: Unter jedem Wort steht seine Bedeutung, zum Beispiel Where is the station – Wo ist der Bahnhof.">
+        <img src="/img/karussell/schritt-4.jpg" width="900" height="1125" loading="lazy" alt="Schritt 2, Hören und mitlesen: Das gesprochene Wort leuchtet mit, so verbinden sich Klang und Bedeutung.">
+        <img src="/img/karussell/schritt-5.jpg" width="900" height="1125" loading="lazy" alt="Schritt 3, Nebenbei hören: beim Kochen, Autofahren oder Spazierengehen.">
+        <img src="/img/karussell/schritt-6.jpg" width="900" height="1125" loading="lazy" alt="Schritt 4, Sprechen: kommt zum Schluss fast von selbst.">
+      </div>
+      <div class="mc-nav">
+        <button type="button" class="mc-prev" aria-label="Zurück">‹</button>
+        <button type="button" class="mc-next" aria-label="Weiter">›</button>
+      </div>
+    </div>
+    <script>
+      // Show carousel instead of the step cards on the German page / Auf DE Karussell statt Kärtchen zeigen
+      document.addEventListener('DOMContentLoaded', function () {
+        if (document.documentElement.lang !== 'de') return;
+        var box = document.querySelector('.method-carousel'), track = box.querySelector('.mc-track');
+        box.hidden = false;
+        document.querySelector('.steps-grid').style.display = 'none';
+        function step(dir) { track.scrollBy({ left: dir * track.querySelector('img').offsetWidth * 1.05, behavior: 'smooth' }); }
+        box.querySelector('.mc-prev').onclick = function () { step(-1); };
+        box.querySelector('.mc-next').onclick = function () { step(1); };
+      });
+    </script>
     <div class="steps-grid">
       <div class="step-card">
         <div class="step-number">1</div>

@@ -1190,3 +1190,15 @@ html[lang^="pl"] .review-note[data-orig="pl"] { display: none; }
   .reviews-marquee { overflow-x: auto; }
   .reviews-track { animation: none; }
 }
+
+/* Explainer carousel in the method section (German page) / Erklär-Karussell im Methoden-Abschnitt (DE) */
+.method-carousel { margin-top: 48px; }
+.mc-track { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px;
+  scrollbar-width: none; }
+.mc-track::-webkit-scrollbar { display: none; }
+.mc-track img { flex: 0 0 340px; width: 340px; height: auto; border-radius: 16px; scroll-snap-align: start;
+  border: 1px solid #e6dfd4; }
+.mc-nav { display: flex; justify-content: center; gap: 16px; margin-top: 20px; }
+.mc-nav button { width: 48px; height: 48px; border-radius: 50%; border: 1px solid #d9d0c3; background: #fff;
+  font-size: 28px; line-height: 1; color: var(--dark); cursor: pointer; }
+@media (max-width: 768px) { .mc-track img { flex-basis: 78vw; width: 78vw; } }
