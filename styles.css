@@ -915,6 +915,9 @@ p  { color: var(--gray-600); }
   margin-right: auto;
 }
 /* Third badge next to the store badges: buy Pro on the website / Dritter Knopf neben den Store-Badges: Pro auf der Website kaufen */
+/* Line with the link to the web version, below the store buttons / Zeile mit dem Link zur Web-Version */
+.cta-section .cta-browser { font-size: 1rem; margin: 24px auto 0; }
+.cta-browser a { color: var(--teal-dark); font-weight: 600; text-decoration: underline; }
 .web-badge { display: inline-flex; align-items: center; gap: 8px; padding: 0 14px; border-radius: 8px; background: var(--teal-dark); color: var(--white); text-decoration: none; line-height: 1.1; font-weight: 600; font-size: 1.05rem; text-align: left; transition: var(--transition); }
 .web-badge small { display: block; font-size: .62rem; font-weight: 500; letter-spacing: .02em; opacity: .9; }
 .web-badge:hover { transform: scale(1.05); color: var(--white); }
