@@ -415,6 +415,40 @@ def translate_attributes(html: str, target_lang: str, api_key: str,
     return "".join(parts)
 
 
+BADGE_TEXT = re.compile(r'(<small>)([^<]*)(</small>)([^<]*)(</span>)')
+
+
+def translate_badges(blocks: list, target_lang: str, api_key: str) -> list:
+    """Übersetzt Ober- und Hauptzeile jedes Web-Knopfs einzeln als reinen Text
+    (Muster `<small>Oberzeile</small>Hauptzeile</span>`). Fällt bei jedem
+    Fehler auf die deutschen Knöpfe zurück. / Translates each web badge's top
+    and main line separately as plain text; falls back to German on error."""
+    texts = []
+    for block in blocks:
+        for _, top, _, main, _ in BADGE_TEXT.findall(block):
+            for t in (top, main):
+                if t.strip() and t not in texts:
+                    texts.append(t)
+    if not texts:
+        return blocks
+    try:
+        translated = deepl_translate_texts([html_unescape(t) for t in texts],
+                                           target_lang, api_key)
+    except Exception as e:
+        print(f"(Knopf-Übersetzung fehlgeschlagen, bleibt deutsch: {e}) ", end="")
+        return blocks
+    if len(translated) != len(texts):
+        print("(Knöpfe: Antwortlänge weicht ab, bleiben deutsch) ", end="")
+        return blocks
+    mapping = {t: html_escape(tr, quote=False) for t, tr in zip(texts, translated)}
+
+    def _swap(m):
+        return (m.group(1) + mapping.get(m.group(2), m.group(2)) + m.group(3)
+                + mapping.get(m.group(4), m.group(4)) + m.group(5))
+
+    return [BADGE_TEXT.sub(_swap, block) for block in blocks]
+
+
 def deepl_translate(html: str, target_lang: str, lang_attr: str,
                     api_key: str) -> str:
     """Übersetzt HTML und schützt ALLE <script>-Blöcke vor DeepL's HTML-Escaping.
@@ -459,9 +493,30 @@ def deepl_translate(html: str, target_lang: str, lang_attr: str,
 
     html_safe = re.sub(r'<!-- (i18n-[a-z]+):start -->.*?<!-- \1:end -->',
                        save_i18n, html_safe, flags=re.DOTALL)
+
+    # Web-Knöpfe („Pro kaufen“, „Web-Version öffnen“) stehen mit den Store-
+    # Knöpfen in einer Zeile. DeepL las die ganze Reihe als EINEN Satz und
+    # verschob Wörter zwischen den Links → doppelte, leere und halbe Knöpfe in
+    # allen Sprachen (2026-12-03). Deshalb jeden Knopf als Ganzes schützen und
+    # nur seine Textzeilen einzeln als reinen Text übersetzen.
+    # / Web badges sit in one row with the store badges; DeepL treated the row
+    # as one sentence and moved words between links. Protect each badge whole
+    # and translate only its text lines one by one as plain text.
+    badge_blocks = []
+
+    def save_badge(match):
+        badge_blocks.append(match.group(0))
+        return f"<!--BADGE_{len(badge_blocks) - 1}-->"
+
+    html_safe = re.sub(r'<a [^>]*class="web-badge[^"]*"[^>]*>.*?</a>',
+                       save_badge, html_safe, flags=re.DOTALL)
+
     translated = deepl_translate_raw(html_safe, target_lang, api_key)
     for idx, block in enumerate(i18n_blocks):
         translated = translated.replace(f"<!--I18N_{idx}-->", block)
+    badge_blocks = translate_badges(badge_blocks, target_lang, api_key)
+    for idx, block in enumerate(badge_blocks):
+        translated = translated.replace(f"<!--BADGE_{idx}-->", block)
 
     # Original-Blöcke zurückeinsetzen. JSON-LD wird dabei inhaltlich übersetzt
     # (Textfelder), Inline-JavaScript bleibt unangetastet — dort wuerde jede
