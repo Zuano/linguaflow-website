@@ -45,6 +45,7 @@
 - Nach 4–8 Wochen: Rankings/Klicks prüfen (v. a. /sk/ und /ro/), dann Phase 2 entscheiden
 
 ## Änderungsprotokoll
+- 2026-12-04: **`feature/web-knopf-oben` in `main` gemergt (`031c360`), DeepL `d879779`.** Alle 33 Sprachen geprüft (je 2 Web- + 2 Pro-Knöpfe, keine leeren Kästen); live geprüft / und /en: Knopf oben neben „Pro kaufen“. Zweig + Worktree gelöscht.
 - 2026-12-04: Zweig `feature/web-knopf-oben`: Knopf „Web-Version öffnen“ zusätzlich oben im Startbereich (`.store-badges`, Höhe 48 px wie „Pro kaufen“); Christian vermisste ihn dort. Lokal geprüft (Desktop eine Reihe, 375 px untereinander, kein Überlauf), DeepL-Schutz per Attrappe bestätigt (2 Web- + 2 Pro-Knöpfe). Merge löst DeepL-Lauf nur für die Startseite aus (~6–10 €).
 - 2026-12-03: **`fix/deepl-web-badges` in `main` gemergt (`5845552`), DeepL-Lauf `bda63f1` nur für die Startseite.** Alle 33 Sprachfassungen geprüft: je 1 Web-Knopf + 2 Pro-Knöpfe, keine leeren Kästen mehr (auch der alte leere Pro-Zwilling ist weg). Live geprüft: /fr und /ar je 4 Knöpfe im Download-Bereich. Knopf „Web-Version öffnen“ damit in allen Sprachen live. Zweig + Worktree gelöscht.
 - 2026-12-03: Zweig `fix/deepl-web-badges`: Knopf-Schutz in `deepl_translate()` + neue `translate_badges()`; Probe mit DeepL-Attrappe an der echten `index.html`: Knopftexte erreichen DeepL-HTML nicht mehr, 3 von 3 Knöpfen ganz, 4 Einzeltexte übersetzt, kein Platzhalter übrig. Echter DeepL-Test nicht möglich (Schlüssel-Nutzung blockiert). Cache-Eintrag `index.html` entfernt (SCRIPT_VERSION bewusst NICHT erhöht).
