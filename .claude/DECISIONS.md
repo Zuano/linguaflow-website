@@ -338,6 +338,14 @@ erreichbar ist. WordPress wurde am 12.07.2026 abgelöst (siehe unten).
   Österreichische Verfahren sind im Briefing nicht recherchiert und bräuchten
   eigene Seiten (Briefing Abschnitt 9, offene Entscheidung 5).
 
+## 2026-12-09 — Frewert-Plan: zwei Punkte bewusst nicht umgesetzt, Ersatzschrift für CLS
+
+- **Startseiten-Title bleibt** „LinguaFlow: App basierend auf der Birkenbihl-Methode“. Der Frewert-Plan schlug „Birkenbihl-App LinguaFlow …“ vor; das widerspricht der Entscheidung vom 2026-11-19 (keine Lizenz, Name nicht als Produktname). Änderung nur mit Christians ausdrücklichem OK.
+- **Deutsche Quellen im Cluster bleiben** (BAMF, Ärzte Zeitung): Der Cluster „Zurück in deinen Beruf“ behandelt bewusst Deutschland (2026-08-21). Die Österreich-Ratgeber verlinken bereits AMS, ÖIF, oesterreich.gv.at.
+- **Ersatzschrift „Inter Fallback“** (Arial mit Inters Maßen per `size-adjust`/`ascent-override`) in `styles.css` statt `font-display: optional`: Inter wird weiter sofort sichtbar, aber der Schriftwechsel verschiebt nichts mehr (Desktop-CLS 0,23 → 0).
+- **Ratgeber-Datum ehrlich:** „Zuletzt aktualisiert: Juli 2026“ = letzter inhaltlicher Stand (spätere Commits nur Navigation/Schrift). Erst nach einer echten inhaltlichen Prüfung auf ein neueres Datum setzen.
+- **Übersetzungen kleiner Textstücke selbst** (Methode-Title, Datumszeile in 33 Sprachen) per Cache-Trick statt DeepL-Neuübersetzung ganzer Seiten.
+
 ## 2026-11-19 — Birkenbihl nur noch erklärend, nicht im Produkt- oder Seitennamen
 
 **Entscheidung:** Der Seitentitel der Startseite lautet „LinguaFlow: App basierend auf der Birkenbihl-Methode“. „Birkenbihl App“ und „Birkenbihl Decoder“ werden nicht mehr verwendet.
