@@ -98,6 +98,11 @@ def main() -> int:
             resize = ["-resize", "1200", "0"] if "/iOS/" in str(src) else []
             dst = OUT / lang / f"{view}.webp"
             subprocess.run(["cwebp", "-quiet", "-q", "82", *resize, str(src), "-o", str(dst)], check=True)
+            # Small copy of the hero image for phones (srcset in index.html, 2026-12-09).
+            # / Kleine Kopie des Startseiten-Bildes fürs Handy (srcset in index.html).
+            if view == "decoding":
+                subprocess.run(["cwebp", "-quiet", "-q", "80", "-resize", "600", "0", str(src),
+                                "-o", str(OUT / lang / "decoding-600.webp")], check=True)
             print(f"{lang}/{view}: {src.relative_to(RAW)}")
     if missing:
         print("FEHLT / MISSING:", ", ".join(missing), file=sys.stderr)

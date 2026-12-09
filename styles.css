@@ -3,6 +3,19 @@
 /* --- Reset & Base --- */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
+/* --- Font fallback with Inter's metrics: while Inter loads, text already takes the
+   same space, so nothing jumps when the font swaps in (desktop CLS 0.23 on 2026-12-08).
+   / Ersatzschrift mit Inters Maßen: Solange Inter lädt, braucht der Text schon gleich
+   viel Platz, beim Schriftwechsel springt nichts mehr. --- */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('Helvetica'), local('Liberation Sans');
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+
 :root {
   --teal:       #0fb49b;
   --teal-dark:  #0a9480;
@@ -24,7 +37,7 @@
   --shadow:     0 4px 24px rgba(0,0,0,.08);
   --shadow-lg:  0 12px 48px rgba(0,0,0,.12);
   --transition: .3s ease;
-  --font:       'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font:       'Inter', 'Inter Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --max-width:  1200px;
 }
 
@@ -1009,6 +1022,8 @@ p  { color: var(--gray-600); }
 }
 .page-header h1 { margin-bottom: 12px; }
 .page-header p { font-size: 1.1rem; }
+/* "Last updated" line under guide headings / „Zuletzt aktualisiert“ unter Ratgeber-Überschriften */
+.page-header p.page-updated { font-size: .9rem; margin-top: 10px; }
 
 .page-content {
   padding: 60px 0 100px;
@@ -1075,6 +1090,16 @@ p  { color: var(--gray-600); }
 }
 .help-card h3 {
   margin-bottom: 10px;
+}
+/* Card titles on hilfe/ratgeber are h2 (no heading-level jump), same look as h3
+   / Kartentitel auf Hilfe/Ratgeber sind h2 (kein Ebenen-Sprung), Optik wie h3 */
+.help-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+.page-content .help-card h2 {
+  font-size: 1.2rem;
+  margin: 28px 0 10px;
 }
 .help-card p {
   font-size: .95rem;

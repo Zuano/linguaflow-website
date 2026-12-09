@@ -75,7 +75,7 @@
       .cl-entry::before { content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--teal); border: 3px solid var(--white); box-shadow: 0 0 0 2px var(--teal); }
       .cl-entry.cl-muted::before { background: var(--gray-400); box-shadow: 0 0 0 2px var(--gray-400); }
       .cl-head { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 6px; }
-      .cl-version { font-size: 1.25rem; font-weight: 800; color: var(--dark); }
+      .cl-head .cl-version { font-size: 1.25rem; font-weight: 800; color: var(--dark); line-height: inherit; margin: 0; }
       .cl-badge { font-size: .75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--teal-light); color: var(--teal-dark); }
       .cl-badge.cl-badge-gray { background: var(--gray-100); color: var(--gray-600); }
       .cl-date { font-size: .9rem; color: var(--gray-400); font-weight: 500; }
@@ -94,7 +94,7 @@
       <!-- 3.7.0 / Android 1.16.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 3.7.0</span>
+          <h2 class="cl-version">Version 3.7.0</h2>
           <span class="cl-badge">iOS 3.7.0</span>
           <span class="cl-badge">Android 1.16.0</span>
           <span class="cl-date">Dezember 2026</span>
@@ -121,7 +121,7 @@
       <!-- Android 1.15.1 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Android 1.15.1</span>
+          <h2 class="cl-version">Android 1.15.1</h2>
           <span class="cl-badge cl-badge-gray">Android 1.15.1</span>
           <span class="cl-date">November 2026</span>
         </div>
@@ -136,7 +136,7 @@
       <!-- 3.6.0 / Android 1.15.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 3.6.0</span>
+          <h2 class="cl-version">Version 3.6.0</h2>
           <span class="cl-badge">iOS 3.6.0</span>
           <span class="cl-badge">Android 1.15.0</span>
           <span class="cl-date">November 2026</span>
@@ -160,7 +160,7 @@
       <!-- 3.5.0 / Android 1.14.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 3.5.0</span>
+          <h2 class="cl-version">Version 3.5.0</h2>
           <span class="cl-badge">iOS 3.5.0</span>
           <span class="cl-badge">Android 1.14.0</span>
           <span class="cl-date">November 2026</span>
@@ -185,7 +185,7 @@
       <!-- Android 1.13.1 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Android 1.13.1</span>
+          <h2 class="cl-version">Android 1.13.1</h2>
           <span class="cl-badge cl-badge-gray">Android 1.13.1</span>
           <span class="cl-date">November 2026</span>
         </div>
@@ -199,7 +199,7 @@
       <!-- 3.4.0 / Android 1.13.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 3.4.0</span>
+          <h2 class="cl-version">Version 3.4.0</h2>
           <span class="cl-badge">iOS 3.4.0</span>
           <span class="cl-badge">Android 1.13.0</span>
           <span class="cl-date">November 2026</span>
@@ -223,7 +223,7 @@
       <!-- Android 1.12.1 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Android 1.12.1</span>
+          <h2 class="cl-version">Android 1.12.1</h2>
           <span class="cl-badge cl-badge-gray">Android 1.12.1</span>
           <span class="cl-date">November 2026</span>
         </div>
@@ -237,7 +237,7 @@
       <!-- 3.3.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 3.3.0</span>
+          <h2 class="cl-version">Version 3.3.0</h2>
           <span class="cl-badge">iOS 3.3.0</span>
           <span class="cl-date">November 2026</span>
         </div>
@@ -262,7 +262,7 @@
       <!-- Android 1.12.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Android 1.12.0</span>
+          <h2 class="cl-version">Android 1.12.0</h2>
           <span class="cl-badge">Android 1.12.0</span>
           <span class="cl-date">November 2026</span>
         </div>
@@ -286,7 +286,7 @@
       <!-- 3.2.1 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Version 3.2.1</span>
+          <h2 class="cl-version">Version 3.2.1</h2>
           <span class="cl-badge cl-badge-gray">iOS 3.2.1</span>
           <span class="cl-date">November 2026</span>
         </div>
@@ -300,7 +300,7 @@
       <!-- Android 1.11.1 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Android 1.11.1</span>
+          <h2 class="cl-version">Android 1.11.1</h2>
           <span class="cl-badge cl-badge-gray">Android 1.11.1</span>
           <span class="cl-date">Oktober 2026</span>
         </div>
@@ -314,7 +314,7 @@
       <!-- 3.2.0 / Android 1.11.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 3.2.0</span>
+          <h2 class="cl-version">Version 3.2.0</h2>
           <span class="cl-badge">iOS 3.2.0</span>
           <span class="cl-badge">Android 1.11.0</span>
           <span class="cl-date">Oktober 2026</span>
@@ -331,7 +331,7 @@
       <!-- 3.1.3 / Android 1.10.1 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Version 3.1.3</span>
+          <h2 class="cl-version">Version 3.1.3</h2>
           <span class="cl-badge cl-badge-gray">iOS 3.1.3</span>
           <span class="cl-badge cl-badge-gray">Android 1.10.1</span>
           <span class="cl-date">September 2026</span>
@@ -351,7 +351,7 @@
       <!-- 3.1.2 / Android 1.10.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 3.1.2</span>
+          <h2 class="cl-version">Version 3.1.2</h2>
           <span class="cl-badge">iOS 3.1.2</span>
           <span class="cl-badge">Android 1.10.0</span>
           <span class="cl-date">September 2026</span>
@@ -372,7 +372,7 @@
       <!-- 3.1.1 (iOS only) -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Version 3.1.1</span>
+          <h2 class="cl-version">Version 3.1.1</h2>
           <span class="cl-badge cl-badge-gray">iOS 3.1.1</span>
           <span class="cl-date">September 2026</span>
         </div>
@@ -386,7 +386,7 @@
       <!-- 3.1 / Android 1.9.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 3.1</span>
+          <h2 class="cl-version">Version 3.1</h2>
           <span class="cl-badge">iOS 3.1</span>
           <span class="cl-badge">Android 1.9.0</span>
           <span class="cl-date">September 2026</span>
@@ -413,7 +413,7 @@
       <!-- 3.0 / Android 1.7.0 + 1.8.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 3.0</span>
+          <h2 class="cl-version">Version 3.0</h2>
           <span class="cl-badge">iOS 3.0</span>
           <span class="cl-badge">Android 1.7.0 / 1.8.0</span>
           <span class="cl-date">September 2026</span>
@@ -435,7 +435,7 @@
       <!-- 2.8.3 / Android 1.5.7 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 2.8.3</span>
+          <h2 class="cl-version">Version 2.8.3</h2>
           <span class="cl-badge">iOS 2.8.3</span>
           <span class="cl-badge">Android 1.5.7</span>
           <span class="cl-date">September 2026</span>
@@ -452,7 +452,7 @@
       <!-- 2.8.1 / Android 1.5.5 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 2.8.1</span>
+          <h2 class="cl-version">Version 2.8.1</h2>
           <span class="cl-badge">iOS 2.8.1</span>
           <span class="cl-badge">Android 1.5.5</span>
           <span class="cl-date">September 2026</span>
@@ -469,7 +469,7 @@
       <!-- 2.8 / Android 1.5.4 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 2.8</span>
+          <h2 class="cl-version">Version 2.8</h2>
           <span class="cl-badge">iOS 2.8</span>
           <span class="cl-badge">Android 1.5.4</span>
           <span class="cl-date">August 2026</span>
@@ -489,7 +489,7 @@
       <!-- 2.7.2 / Android 1.5.3 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Version 2.7.2</span>
+          <h2 class="cl-version">Version 2.7.2</h2>
           <span class="cl-badge cl-badge-gray">iOS 2.7.2</span>
           <span class="cl-badge cl-badge-gray">Android 1.5.3</span>
           <span class="cl-date">August 2026</span>
@@ -506,7 +506,7 @@
       <!-- 2.6.1 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Version 2.6.1</span>
+          <h2 class="cl-version">Version 2.6.1</h2>
           <span class="cl-badge cl-badge-gray">iOS 2.6.1</span>
           <span class="cl-date">August 2026</span>
         </div>
@@ -519,7 +519,7 @@
       <!-- 2.6 / Android 1.5.1 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 2.6</span>
+          <h2 class="cl-version">Version 2.6</h2>
           <span class="cl-badge">iOS 2.6</span>
           <span class="cl-badge">Android 1.5.1</span>
           <span class="cl-date">August 2026</span>
@@ -538,7 +538,7 @@
       <!-- 2.5 / Android 1.5.0 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 2.5</span>
+          <h2 class="cl-version">Version 2.5</h2>
           <span class="cl-badge">iOS 2.5</span>
           <span class="cl-badge">Android 1.5.0</span>
           <span class="cl-date">August 2026</span>
@@ -561,7 +561,7 @@
       <!-- 2.4 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 2.4</span>
+          <h2 class="cl-version">Version 2.4</h2>
           <span class="cl-badge">iOS</span>
           <span class="cl-date">Juli 2026</span>
         </div>
@@ -582,7 +582,7 @@
       <!-- 2.3.1 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 2.3.1</span>
+          <h2 class="cl-version">Version 2.3.1</h2>
           <span class="cl-badge">iOS</span>
           <span class="cl-date">Juli 2026</span>
         </div>
@@ -597,7 +597,7 @@
       <!-- 2.3 -->
       <div class="cl-entry">
         <div class="cl-head">
-          <span class="cl-version">Version 2.3</span>
+          <h2 class="cl-version">Version 2.3</h2>
           <span class="cl-badge">iOS</span>
           <span class="cl-date">Juli 2026</span>
         </div>
@@ -625,7 +625,7 @@
       <!-- 2.0 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Version 2.0</span>
+          <h2 class="cl-version">Version 2.0</h2>
           <span class="cl-badge">iOS</span>
           <span class="cl-date">Anfang 2026</span>
         </div>
@@ -640,7 +640,7 @@
       <!-- 1.0 -->
       <div class="cl-entry cl-muted">
         <div class="cl-head">
-          <span class="cl-version">Version 1.0</span>
+          <h2 class="cl-version">Version 1.0</h2>
           <span class="cl-badge">iOS</span>
           <span class="cl-date">2025</span>
         </div>
