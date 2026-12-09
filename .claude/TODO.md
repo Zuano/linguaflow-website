@@ -46,6 +46,7 @@
 - Nach 4–8 Wochen: Rankings/Klicks prüfen (v. a. /sk/ und /ro/), dann Phase 2 entscheiden
 
 ## Änderungsprotokoll
+- 2026-12-09: Christian: LinguaFlow kann keine eigenen Audiodateien übernehmen (nur Texte) → FlowLinguas Aussage korrekt; Entwürfe Vergleichsseite + FlowLingua-Mail angepasst.
 - 2026-12-09: Entscheidung Christian: Play-Store-Kontakt contact@linguaflow.app bleibt (kommt auch an), keine Umstellung auf hello@ nötig (Frewert-Punkt E5 erledigt).
 - 2026-12-09 (Zweig `claude/frewert-massnahmen-9b31bf`): Frewert-Maßnahmen Abschnitt A umgesetzt (Details unter „In Arbeit"); Lighthouse lokal: Desktop CLS 0, Perf 100, SEO 100; mobil CLS 0,006, LCP 2,1 s, Perf 98. Externe Links der Ratgeber 200 (außer gbr.goeg.at 403 = Bot-Sperre, im Browser-Panel gesperrt, nicht geprüft).
 - 2026-12-04: **`feature/web-knopf-oben` in `main` gemergt (`031c360`), DeepL `d879779`.** Alle 33 Sprachen geprüft (je 2 Web- + 2 Pro-Knöpfe, keine leeren Kästen); live geprüft / und /en: Knopf oben neben „Pro kaufen“. Zweig + Worktree gelöscht.

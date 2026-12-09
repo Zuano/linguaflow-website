@@ -27,11 +27,10 @@ Die Namen sind fast gleich, die Apps nicht. **LinguaFlow** (linguaflow.app) komm
 | **Birlingo** | Birlingo GmbH, Luzern (CH) | 8 (u. a. EN, FR, IT, ES, bis B1) | auf der Website nicht erwähnt | ja, mit Testlektionen | 83,88 €/12 Monate; Lifetime 129 € | Web, iOS, Android |
 | **FlowLingua** | Einzelunternehmer, Friedberg (DE) | 24 | ja (EPUB, PDF, DOCX, YouTube, Audio) | nein, 7 Tage Test | ab 4,99 €/Monat | iOS, Android, Web, Browser-Erweiterung |
 | **Jicki** | Jicki GmbH, Freiburg (DE) | 9 (u. a. EN, FR, ES, IT, JA) | auf der Website nicht erwähnt | ja, 2 Lektionen je Sprache | 83,40 €/12 Monate | Web, iOS, Android |
-| **LinguaFlow** | LinguaFlow e.U., Ottensheim (AT) | über 30 | ja (Foto, Link, PDF, Word, Diktat) – keine eigenen Audiodateien* | ja, dauerhaft mit Tageslimits | 109,99 €/Jahr; 54,99 €/3 Monate | iOS, iPadOS, Android, Web |
+| **LinguaFlow** | LinguaFlow e.U., Ottensheim (AT) | über 30 | ja (Foto, Link, PDF, Word, Diktat) – keine eigenen Audiodateien | ja, dauerhaft mit Tageslimits | 109,99 €/Jahr; 54,99 €/3 Monate | iOS, iPadOS, Android, Web |
 | **Linguajet** | Linguajet GmbH, München (DE) | 7 (u. a. EN, FR, IT, ES, HR, EL, PT) | nein, fertige Lern-Serien | 1 Demo-Episode je Sprache | Monatsabo, 12 Monate, Lifetime (Preise auf der Website) | Web und Web-App für iOS/Android (nicht in den Stores) |
 | **Viva La Lingo** | Einzelunternehmer, Werder/Havel (DE) | 3 verfügbar (DE, ES, EN), weitere angekündigt | nicht erwähnt | ja | App Store: ab 1,99 €/Monat (Website nennt abweichend einmalig 4,99 €) | iOS, iPadOS, Mac, visionOS |
 
-\* *[Christian prüfen: Stimmt „keine eigenen Audiodateien“? FlowLinguas Vergleich schreibt „eigene Texte ja, eigene Audiodateien nein“.]*
 
 ## Welche App passt zu wem?
 

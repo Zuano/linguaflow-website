@@ -10,4 +10,4 @@ Nichts davon ist live oder verschickt. `.claude/` wird von GitHub Pages nicht ve
 | `04-mails-redaktionen.md` | Mails an talkREAL, trusted.de, Macwelt, Sprachheld, FlowLingua | Christian: Adressen + Testzugang einsetzen, selbst senden |
 | `05-bewertungs-einladung.md` | Einladungstexte für Trustpilot (DE/EN), regelkonform | erst nach Trustpilot-Profil |
 
-Offene Faktenfrage: Kann LinguaFlow eigene **Audiodateien** verwenden? FlowLingua schreibt „nein" (in 01 und 04 markiert).
+Geklärt 2026-12-09 (Christian): Eigene Audiodateien gehen in LinguaFlow nicht – FlowLinguas Aussage stimmt, keine Korrektur nötig.

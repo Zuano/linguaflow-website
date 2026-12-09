@@ -91,7 +91,6 @@ danke, dass Sie LinguaFlow in Ihrer Bestenliste der Birkenbihl-Apps erwähnen. W
 
 Darf ich Sie bitten, den Eintrag kurz zu prüfen?
 - **Name und Link:** LinguaFlow, https://linguaflow.app (LinguaFlow e.U., Österreich)
-- **[AUSSAGE ZUM PRÜFEN – erst einsetzen, wenn Christian geklärt hat, ob sie stimmt:** In Ihrem Artikel (flowlingua.com/birkenbihl-apps, Stand 26.10.2026) steht „eigene Texte ja, eigene Audiodateien nein“. Richtig ist: Eigene *Texte* (Foto, Link, PDF, Word, Diktat) lassen sich dekodieren und vorlesen; das Hochladen eigener *Audiodateien* bietet LinguaFlow derzeit **[nicht / doch] an**.**]**
 - **Preise (Stand Dezember 2026):** dauerhaft kostenlos mit Tageslimits; Pro 109,99 €/Jahr oder 54,99 €/3 Monate
 - **Sprachen:** über 30
 - **Plattformen:** iOS, iPadOS, Android **und Web** (im Artikel stehen nur iOS und Android)
