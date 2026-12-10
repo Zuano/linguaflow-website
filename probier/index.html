@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <!-- Try-it landing page: experience word-by-word decoding before going to the store. No third parties.
+       Ausprobier-Seite: Wort-für-Wort-Dekodierung erleben, bevor es in den Store geht. Keine fremden Dienste. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>LinguaFlow ausprobieren</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="stylesheet" href="probier.css">
+  <script src="probier.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="/icon-192.png" width="48" height="48" alt="">
+      <span>LinguaFlow</span>
+    </header>
+
+    <h1>Verstehen statt Vokabeln pauken</h1>
+    <p class="lead">Tippe auf „Anhören“ und lies mit: Unter jedem Wort steht, was es bedeutet.</p>
+
+    <div class="pills" role="group" aria-label="Sprache wählen">
+      <button type="button" data-lang="en" aria-pressed="true">Englisch</button>
+      <button type="button" data-lang="es" aria-pressed="false">Spanisch</button>
+      <button type="button" data-lang="it" aria-pressed="false">Italienisch</button>
+    </div>
+
+    <section class="card" aria-live="polite">
+      <div id="words" class="words"></div>
+      <p class="label">Sinngemäß</p>
+      <p id="sense" class="sense"></p>
+      <button id="play" type="button" class="play">▶ Anhören</button>
+    </section>
+
+    <p class="note">So funktioniert LinguaFlow mit jedem Text, den du selbst einfügst oder fotografierst, in über 30 Sprachen.
+      Basierend auf der Methode von Vera F. Birkenbihl.</p>
+
+    <video class="video" controls preload="none" playsinline poster="promo-poster.png" src="promo.mp4"
+      aria-label="Kurzes Video: So funktioniert LinguaFlow"></video>
+
+    <div class="stores">
+      <a id="ios" class="btn" href="https://apps.apple.com/app/apple-store/id6744939323?pt=127767390&amp;ct=probier-web&amp;mt=8">App Store (iPhone, iPad)</a>
+      <a id="android" class="btn" href="https://play.google.com/store/apps/details?id=com.linguaflow&amp;referrer=utm_source%3Dprobier%26utm_campaign%3Dprobier-web">Google Play (Android)</a>
+    </div>
+    <p class="small">Gratis laden · <a href="/">Zur Website</a></p>
+  </main>
+</body>
+</html>
