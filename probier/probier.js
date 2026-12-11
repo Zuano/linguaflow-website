@@ -113,8 +113,8 @@
 
   // Store buttons: tagged links; on a phone only the matching store.
   // Store-Knöpfe: gekennzeichnete Links; am Handy nur der passende Store.
-  document.querySelectorAll('.btn.ios').forEach(function (btn) { btn.href = ios; btn.hidden = isAndroid; });
-  document.querySelectorAll('.btn.android').forEach(function (btn) { btn.href = android; btn.hidden = isIOS; });
+  document.querySelectorAll('.badge.ios').forEach(function (btn) { btn.href = ios; btn.hidden = isAndroid; });
+  document.querySelectorAll('.badge.android').forEach(function (btn) { btn.href = android; btn.hidden = isIOS; });
 
   // Review carousel: swipe or use the arrows; nothing moves by itself.
   // Rezensions-Karussell: wischen oder Pfeile; nichts bewegt sich von selbst.
