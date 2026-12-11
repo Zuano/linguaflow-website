@@ -1,24 +1,33 @@
-// Try-it page: shows a sample sentence word by word, plays the app voice and highlights the spoken word.
-// Ausprobier-Seite: zeigt einen Beispielsatz Wort für Wort, spielt die App-Stimme und markiert das gesprochene Wort.
+// Try-it page: shows a short dialog word by word, plays the app voice and highlights the spoken word.
+// Ausprobier-Seite: zeigt einen kurzen Dialog Wort für Wort, spielt die App-Stimme und markiert das gesprochene Wort.
 (function () {
-  // Word pairs and word timings (seconds) from the ElevenLabs alignment of each audio file.
-  // Wortpaare und Wortzeiten (Sekunden) aus der ElevenLabs-Zeitmarkierung der jeweiligen Tondatei.
+  // Each line: foreign words, word-by-word meaning, natural translation, start time (seconds) of each word.
+  // Je Zeile: Wörter der Fremdsprache, Bedeutung Wort für Wort, sinngemäße Übersetzung, Startzeit (Sekunden) je Wort.
   var SAMPLES = {
-    en: { name: 'Englisch', sense: 'Ich freue mich darauf.',
+    en: { name: 'Englisch',
       ask: 'Und was heißt dann „I am looking forward to Friday“?',
       answers: ['Ich schaue am Freitag vorbei.', 'Ich freue mich auf Freitag.', 'Ich fahre am Freitag weiter.'], right: 1,
-      words: [['I', 'Ich'], ['am', 'bin'], ['looking', 'schauend'], ['forward', 'vorwärts'], ['to', 'zu'], ['it.', 'es.']],
-      times: [[0, .08], [.16, .27], [.33, .58], [.65, .93], [.96, 1.03], [1.13, 1.62]] },
-    es: { name: 'Spanisch', sense: 'Ich mag Kaffee.',
+      lines: [
+        ['Are you coming on Friday?', 'Bist du kommend am Freitag?', 'Kommst du am Freitag?', [0, .22, .35, .64, .78]],
+        ['Yes, I am looking forward to it.', 'Ja, ich bin schauend vorwärts zu es.', 'Ja, ich freue mich darauf.', [2.08, 2.5, 2.64, 2.8, 3.08, 3.34, 3.48]],
+        ['Me too. See you then!', 'Mich auch. Sehe dich dann!', 'Ich mich auch. Bis dann!', [4.39, 4.67, 5.27, 5.52, 5.66]]
+      ] },
+    es: { name: 'Spanisch',
       ask: 'Und was heißt dann „Me gusta el vino“?',
       answers: ['Ich mag Wein.', 'Ich kaufe Wein.', 'Der Wein ist teuer.'], right: 0,
-      words: [['Me', 'Mir'], ['gusta', 'gefällt'], ['el', 'der'], ['café.', 'Kaffee.']],
-      times: [[0, .16], [.2, .46], [.5, .56], [.64, 1.35]] },
-    it: { name: 'Italienisch', sense: 'Ich vermisse dich.',
+      lines: [
+        ['¿Quieres un café?', 'Willst-du einen Kaffee?', 'Möchtest du einen Kaffee?', [0, .41, .5]],
+        ['Sí, me gusta el café.', 'Ja, mir gefällt der Kaffee.', 'Ja, ich mag Kaffee.', [1.66, 2.02, 2.17, 2.45, 2.57]],
+        ['¿Con leche o solo?', 'Mit Milch oder allein?', 'Mit Milch oder schwarz?', [3.88, 4.15, 4.48, 4.56]]
+      ] },
+    it: { name: 'Italienisch',
       ask: 'Und was heißt dann „Mi manchi tanto“?',
       answers: ['Ich danke dir sehr.', 'Ich warte schon lange.', 'Ich vermisse dich sehr.'], right: 2,
-      words: [['Mi', 'Mir'], ['manchi.', 'fehlst-du.']],
-      times: [[0, .16], [.22, 1.11]] }
+      lines: [
+        ['Mi manchi.', 'Mir fehlst-du.', 'Ich vermisse dich.', [0, .22]],
+        ['Anche tu mi manchi.', 'Auch du mir fehlst.', 'Ich vermisse dich auch.', [1.61, 1.96, 2.14, 2.26]],
+        ['Ci vediamo domani?', 'Uns sehen-wir morgen?', 'Sehen wir uns morgen?', [3.55, 3.74, 4.03]]
+      ] }
   };
 
   // Source tag from ?v= (like /m/): only short, safe tags, otherwise "web".
@@ -33,8 +42,9 @@
   var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   var isAndroid = /Android/.test(ua);
 
-  var wordsEl = document.getElementById('words');
-  var senseEl = document.getElementById('sense');
+  var dialogEl = document.getElementById('dialog');
+  var spans = [];   // word elements / Wort-Elemente
+  var starts = [];  // their start times / ihre Startzeiten
   var playBtn = document.getElementById('play');
   var quiz = document.getElementById('quiz');
   var answersEl = document.getElementById('answers');
@@ -47,18 +57,31 @@
   function show(lang) {
     current = lang;
     audio.pause();
-    audio.src = 'audio/' + lang + '.mp3';
+    audio.src = 'audio/' + lang + '.mp3?2'; // raise the number when the audio changes / Zahl erhöhen, wenn sich der Ton ändert
     var s = SAMPLES[lang];
-    wordsEl.textContent = '';
-    s.words.forEach(function (p) {
-      var w = document.createElement('span');
-      w.className = 'w';
-      var b = document.createElement('b'); b.textContent = p[0];
-      var i = document.createElement('i'); i.textContent = p[1];
-      w.appendChild(b); w.appendChild(i);
-      wordsEl.appendChild(w);
+    dialogEl.textContent = '';
+    spans = [];
+    starts = [];
+    s.lines.forEach(function (line) {
+      var row = document.createElement('div');
+      row.className = 'words';
+      var meaning = line[1].split(' ');
+      line[0].split(' ').forEach(function (word, k) {
+        var w = document.createElement('span');
+        w.className = 'w';
+        var b = document.createElement('b'); b.textContent = word; b.lang = lang;
+        var i = document.createElement('i'); i.textContent = meaning[k];
+        w.appendChild(b); w.appendChild(i);
+        row.appendChild(w);
+        spans.push(w);
+        starts.push(line[3][k]);
+      });
+      var sense = document.createElement('p');
+      sense.className = 'sense';
+      sense.textContent = line[2];
+      dialogEl.appendChild(row);
+      dialogEl.appendChild(sense);
     });
-    senseEl.textContent = s.sense;
     document.getElementById('langname').textContent = s.name;
     buildQuiz(s);
     document.querySelectorAll('.pills button').forEach(function (btn) {
@@ -83,7 +106,7 @@
         btn.className = ok ? 'right' : 'wrong';
         feedback.textContent = ok
           ? 'Richtig! Du hast gerade einen neuen Satz verstanden, ganz ohne Vokabelliste.'
-          : 'Noch nicht. Schau dir oben die Wörter noch einmal an.';
+          : 'Noch nicht. Schau dir oben den Dialog noch einmal an.';
       });
       answersEl.appendChild(btn);
     });
@@ -92,10 +115,10 @@
   // Highlight the word whose time span contains the current playback position.
   // Das Wort markieren, in dessen Zeitspanne die aktuelle Abspielposition liegt.
   function tick() {
-    var t = audio.currentTime, times = SAMPLES[current].times, spans = wordsEl.children;
+    var t = audio.currentTime;
     for (var k = 0; k < spans.length; k++) {
-      var on = t >= times[k][0] - 0.03 && (k + 1 < times.length ? t < times[k + 1][0] : !audio.ended);
-      spans[k].classList.toggle('on', on && !audio.paused);
+      var on = t >= starts[k] - 0.03 && (k + 1 === starts.length || t < starts[k + 1] - 0.03);
+      spans[k].classList.toggle('on', on && !audio.paused && !audio.ended);
     }
     if (!audio.paused) frame = requestAnimationFrame(tick);
   }
