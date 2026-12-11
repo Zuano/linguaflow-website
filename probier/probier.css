@@ -9,7 +9,7 @@ h1 { font-size: 28px; line-height: 1.2; margin: 24px 0 8px; }
 .pills { display: flex; gap: 8px; margin: 18px 0 12px; flex-wrap: wrap; }
 .pills button { font: inherit; font-size: 15px; padding: 8px 14px; border-radius: 999px; cursor: pointer;
   border: 1px solid #d6d6e2; background: #fff; color: #1a1a2e; }
-.pills button[aria-pressed="true"] { background: #ece8ff; border-color: #7c6bd6; font-weight: 600; }
+.pills button[aria-pressed="true"] { background: #e3f6f2; border-color: #087a69; font-weight: 600; }
 .card { background: #f4f4f8; border-radius: 16px; padding: 20px; }
 .words { display: flex; flex-wrap: wrap; gap: 6px 4px; }
 .w { display: flex; flex-direction: column; padding: 4px 6px; border-radius: 8px; transition: background .15s; }
@@ -75,7 +75,7 @@ h2 { font-size: 21px; margin: 32px 0 4px; }
   .lead, .note, .small, .label, .w i { color: #b8b8c8; }
   .card { background: #1e1e2e; }
   .pills button { background: #1e1e2e; color: #f0f0f5; border-color: #3a3a52; }
-  .pills button[aria-pressed="true"] { background: #3b3366; border-color: #9d8ff0; }
+  .pills button[aria-pressed="true"] { background: #173a38; border-color: #3fd0ba; }
   .sense { color: #7fa8ff; }
   .play { background: #0fb49b; }
 }
