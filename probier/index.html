@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <!-- Try-it landing page: experience word-by-word decoding before going to the store. No third parties.
+       Ausprobier-Seite: Wort-für-Wort-Dekodierung erleben, bevor es in den Store geht. Keine fremden Dienste. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>LinguaFlow ausprobieren</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="stylesheet" href="probier.css?5">
+  <script src="probier.js?3" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="/icon-192.png" width="48" height="48" alt="">
+      <span>LinguaFlow</span>
+    </header>
+
+    <h1>Lies und hör echte Texte auf <span id="langname">Englisch</span>, auch als Anfänger</h1>
+    <p class="lead">Tippe auf „Anhören“ und lies mit: Unter jedem Wort steht, was es bedeutet.</p>
+
+    <div class="pills" role="group" aria-label="Sprache wählen">
+      <button type="button" data-lang="en" aria-pressed="true">Englisch</button>
+      <button type="button" data-lang="es" aria-pressed="false">Spanisch</button>
+      <button type="button" data-lang="it" aria-pressed="false">Italienisch</button>
+    </div>
+
+    <section class="card">
+      <div id="words" class="words"></div>
+      <p class="hint"><strong>Klingt komisch?</strong> Das ist Absicht: So baut die andere Sprache den Satz. Deshalb verstehst du ihn, ohne Vokabeln zu pauken.</p>
+      <p class="label">Sinngemäß</p>
+      <p id="sense" class="sense"></p>
+      <button id="play" type="button" class="play">▶ Anhören</button>
+      <div id="quiz" class="quiz" hidden>
+        <p id="question" class="question"></p>
+        <div id="answers" class="answers"></div>
+        <p id="feedback" class="feedback" role="status"></p>
+      </div>
+    </section>
+
+    <div class="stores">
+      <a class="badge ios" href="https://apps.apple.com/app/apple-store/id6744939323?pt=127767390&amp;ct=probier-web&amp;mt=8"><img src="/img/badge-appstore.svg" width="168" height="56" alt="Laden im App Store"></a>
+      <a class="badge android" href="https://play.google.com/store/apps/details?id=com.linguaflow&amp;referrer=utm_source%3Dprobier%26utm_campaign%3Dprobier-web"><img src="/img/badge-playstore.svg" width="189" height="56" alt="Jetzt bei Google Play"></a>
+    </div>
+    <p class="price"><strong>Dauerhaft kostenlos nutzbar, mit Limits.</strong> Eine Woche ohne Registrierung, danach mit kostenlosem Konto.
+      <a href="#vergleich">Kostenlos und Pro im Vergleich</a></p>
+
+    <p class="note">So funktioniert LinguaFlow mit jedem Text, den du selbst einfügst, in über 30 Sprachen. Mit Pro kannst du Texte auch fotografieren.
+      Basierend auf der Methode von Vera F. Birkenbihl.</p>
+
+    <section class="reviews" aria-labelledby="reviews-title">
+      <h2 id="reviews-title">Das sagen Lernende</h2>
+      <p class="sub">Echte Rezensionen aus dem App Store und von Google Play.</p>
+      <div id="track" class="track" tabindex="0" role="group" aria-label="Rezensionen, seitlich wischen">
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Beste App als zentrale Schaltstelle für mehrere Fremdsprachen. Die Birkenbihl-Methode (getestet wurde Spanisch) ist hier sehr gut umgesetzt: verständlich, konsequent und im Alltag wirklich nutzbar, vom Dekodieren bis zum aktiven Sprechen. Besonders beeindruckt hat mich das Engagement des Entwicklers: Auf sämtliche meiner Fehlermeldungen wurde sofort reagiert und diese wurden umgehend behoben. Dazu die ungewöhnlich faire Testphase von 30 Tagen – genug Zeit, um in Ruhe zu testen. Klare Empfehlung!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play</figcaption>
+      </figure>
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Habe schon lange auf eine echte Umsetzung der Birkenbihlmethode gewartet und erhoffe mir mit dieser App deutliche Verbesserungen in meinen Bemühungen. Bisher lässt es sich gut an. Der Support ist Spitze.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store</figcaption>
+      </figure>
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Ein großartiges Werkzeug zum Sprachenlernen 🔥 Am besten gefällt mir, dass man jetzt kostenlose E-Books findet, die man in seiner Zielsprache dekodieren und lesen kann! Nach meiner ersten Rezension hat sich der Entwickler gemeldet und auf mein Feedback gehört. Die Fehler sind behoben und es gibt neue Funktionen, die das Ganze viel angenehmer machen. Mit den neuen Wiedergabe-Optionen kann ich einzelne Wörter oder Sätze herausgreifen und so oft und so schnell abspielen, wie ich will. Danke fürs Zuhören.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· aus dem Englischen übersetzt</span></figcaption>
+      </figure>
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Endlich eine App für Fans der Sprachlernmethode nach Vera F. Birkenbihl. Die vier Schritte der Methode werden unverfälscht und elegant umgesetzt. Sehr engagierter und vor allem offener Entwickler. Über kleinere Kinderkrankheiten kann man locker hinwegsehen, vor allem weil die App kontinuierlich verbessert wird. Ich wünsche der App und dem Entwickler einen großen Erfolg.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play</figcaption>
+      </figure>
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Ich kann diese App sehr empfehlen. Sie spart viel Zeit und beschleunigt das Sprachenlernen deutlich 💯💥. Die Entwickler achten darauf, dass alles richtig funktioniert, und lösen alle Probleme sehr schnell.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· aus dem Polnischen übersetzt</span></figcaption>
+      </figure>
+      </div>
+      <div class="nav">
+        <button id="prev" type="button" aria-label="Vorige Rezension">‹</button>
+        <span id="count">1 / 5</span>
+        <button id="next" type="button" aria-label="Nächste Rezension">›</button>
+      </div>
+    </section>
+
+    <section id="vergleich" class="compare">
+      <h2>Was ist kostenlos, was kann Pro?</h2>
+      <table>
+        <thead>
+          <tr><td></td><th scope="col">Kostenlos</th><th scope="col">Pro</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Texte dekodieren</th><td>4 pro Tag, je bis 1.000 Zeichen</td><td>ohne Limit*</td></tr>
+          <tr><th scope="row">Vorlesen</th><td>30 Minuten pro Tag</td><td>ohne Limit*</td></tr>
+          <tr><th scope="row">Lernweg</th><td>erste 5 Kapitel</td><td>alle Kapitel</td></tr>
+          <tr><th scope="row">Bücher</th><td>3 Abschnitte pro Tag</td><td>ganze Bücher</td></tr>
+          <tr><th scope="row">Gespräche mit der KI</th><td>5 Runden pro Tag</td><td>ohne Limit*</td></tr>
+          <tr><th scope="row">Texte fotografieren</th><td><span aria-label="nicht enthalten">–</span></td><td>enthalten</td></tr>
+          <tr><th scope="row">KI-Texte generieren</th><td><span aria-label="nicht enthalten">–</span></td><td>enthalten</td></tr>
+          <tr class="cost"><th scope="row">Preis</th><td>0 €, dauerhaft</td><td>109,99 € im Jahr oder 54,99 € für 3 Monate</td></tr>
+        </tbody>
+      </table>
+      <p class="fine">Jahresabo im App Store und bei Google Play: Neue Abonnenten testen 30 Tage kostenlos, danach 109,99 € im Jahr, wenn du nicht vorher kündigst.
+        Preise in Euro inkl. MwSt., je nach Land abweichend.<br>* Im Rahmen von Fair Use: gedacht für normales persönliches Lernen.</p>
+    </section>
+
+    <h2>LinguaFlow im Video</h2>
+
+    <video class="video" controls preload="none" playsinline width="1080" height="1920" poster="promo-poster-hoch.png" src="promo-hoch.mp4"
+      aria-label="Kurzes Video: So funktioniert LinguaFlow"></video>
+
+    <div class="stores">
+      <a class="badge ios" href="https://apps.apple.com/app/apple-store/id6744939323?pt=127767390&amp;ct=probier-web&amp;mt=8"><img src="/img/badge-appstore.svg" width="168" height="56" alt="Laden im App Store"></a>
+      <a class="badge android" href="https://play.google.com/store/apps/details?id=com.linguaflow&amp;referrer=utm_source%3Dprobier%26utm_campaign%3Dprobier-web"><img src="/img/badge-playstore.svg" width="189" height="56" alt="Jetzt bei Google Play"></a>
+    </div>
+    <p class="small"><a href="/">Zur Website</a> · <a href="/kontakt/">Kontakt</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></p>
+  </main>
+</body>
+</html>
