@@ -21,7 +21,7 @@ h1 { font-size: 28px; line-height: 1.2; margin: 24px 0 8px; }
 .sense { margin: 0; font-size: 20px; font-weight: 600; color: #2563eb; }
 .play { margin-top: 18px; width: 100%; font: inherit; font-size: 18px; font-weight: 700; padding: 14px;
   border: 0; border-radius: 12px; background: #1a1a2e; color: #fff; cursor: pointer; }
-.video { display: block; width: 100%; border-radius: 14px; margin: 18px 0 8px; background: #1a1a2e; }
+.video { display: block; width: 100%; height: auto; border-radius: 14px; margin: 18px 0 8px; background: #1a1a2e; }
 .btn { display: block; margin: 12px 0; padding: 15px 18px; border-radius: 12px; text-align: center;
   background: #087a69; color: #fff; text-decoration: none; font-weight: 700; font-size: 17px; }
 .small { text-align: center; font-size: 14px; color: #555570; }

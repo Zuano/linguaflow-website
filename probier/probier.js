@@ -133,5 +133,14 @@
     document.getElementById('count').textContent = (index() + 1) + ' / ' + cards.length;
   });
 
+  // Phones get the portrait video (set in the HTML), wider screens the landscape one.
+  // Handys bekommen das Hochformat-Video (steht im HTML), breitere Bildschirme das Querformat.
+  if (window.matchMedia('(min-width: 600px)').matches) {
+    var video = document.querySelector('.video');
+    video.width = 1920; video.height = 1080;
+    video.poster = 'promo-poster-quer.png';
+    video.src = 'promo-quer.mp4';
+  }
+
   show('en');
 })();
