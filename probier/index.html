@@ -10,8 +10,8 @@
   <meta name="referrer" content="no-referrer">
   <title>LinguaFlow ausprobieren</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-  <link rel="stylesheet" href="probier.css?5">
-  <script src="probier.js?3" defer></script>
+  <link rel="stylesheet" href="probier.css?7">
+  <script src="probier.js?5" defer></script>
 </head>
 <body>
   <main>
@@ -21,7 +21,7 @@
     </header>
 
     <h1>Lies und hör echte Texte auf <span id="langname">Englisch</span>, auch als Anfänger</h1>
-    <p class="lead">Tippe auf „Anhören“ und lies mit: Unter jedem Wort steht, was es bedeutet.</p>
+    <p class="lead">Tippe auf „Anhören“ und lies mit: Unter jedem Wort steht, was es bedeutet. In Blau steht, was gemeint ist.</p>
 
     <div class="pills" role="group" aria-label="Sprache wählen">
       <button type="button" data-lang="en" aria-pressed="true">Englisch</button>
@@ -30,10 +30,8 @@
     </div>
 
     <section class="card">
-      <div id="words" class="words"></div>
-      <p class="hint"><strong>Klingt komisch?</strong> Das ist Absicht: So baut die andere Sprache den Satz. Deshalb verstehst du ihn, ohne Vokabeln zu pauken.</p>
-      <p class="label">Sinngemäß</p>
-      <p id="sense" class="sense"></p>
+      <div id="dialog"></div>
+      <p class="hint"><strong>Klingt komisch?</strong> Das ist Absicht: So baut die andere Sprache den Satz.</p>
       <button id="play" type="button" class="play">▶ Anhören</button>
       <div id="quiz" class="quiz" hidden>
         <p id="question" class="question"></p>
@@ -46,16 +44,41 @@
       <a class="badge ios" href="https://apps.apple.com/app/apple-store/id6744939323?pt=127767390&amp;ct=probier-web&amp;mt=8"><img src="/img/badge-appstore.svg" width="168" height="56" alt="Laden im App Store"></a>
       <a class="badge android" href="https://play.google.com/store/apps/details?id=com.linguaflow&amp;referrer=utm_source%3Dprobier%26utm_campaign%3Dprobier-web"><img src="/img/badge-playstore.svg" width="189" height="56" alt="Jetzt bei Google Play"></a>
     </div>
-    <p class="price"><strong>Dauerhaft kostenlos nutzbar, mit Limits.</strong> Eine Woche ohne Registrierung, danach mit kostenlosem Konto.
+    <p class="price"><strong>Dauerhaft kostenlos:</strong> jeden Tag 4 Texte dekodieren und 30 Minuten anhören. Eine Woche ohne Registrierung, danach mit kostenlosem Konto.
       <a href="#vergleich">Kostenlos und Pro im Vergleich</a></p>
 
-    <p class="note">So funktioniert LinguaFlow mit jedem Text, den du selbst einfügst, in über 30 Sprachen. Mit Pro kannst du Texte auch fotografieren.
-      Basierend auf der Methode von Vera F. Birkenbihl.</p>
+    <section>
+      <h2>So sieht das in der App aus</h2>
+      <div class="shots">
+        <figure><img src="app-decoding.jpg" width="640" height="1390" loading="lazy" alt="App-Bildschirm: französische Geschichte, unter jedem Wort die deutsche Bedeutung, darunter in Blau die Übersetzung. Das gesprochene Wort ist grün markiert.">
+          <figcaption>Dein Text, Wort für Wort</figcaption></figure>
+        <figure><img src="app-reader.jpg" width="640" height="1390" loading="lazy" alt="App-Bildschirm: Seite aus dem französischen Buch Les trois mousquetaires mit deutscher Bedeutung bei jedem Wort.">
+          <figcaption>Ganze Bücher lesen und hören</figcaption></figure>
+      </div>
+      <p class="note">Das geht mit jedem Text, den du selbst einfügst, in über 30 Sprachen. Mit Pro kannst du Texte auch fotografieren.</p>
+    </section>
+
+    <section>
+      <h2>So lernst du damit</h2>
+      <ol class="steps">
+        <li><strong>Verstehen:</strong> Die App schreibt unter jedes Wort, was es bedeutet.</li>
+        <li><strong>Mitlesen:</strong> Du hörst den Text und liest mit.</li>
+        <li><strong>Nebenbei hören:</strong> beim Kochen, Spazieren oder Autofahren.</li>
+        <li><strong>Sprechen:</strong> Du übst Gespräche mit dem KI-Partner.</li>
+      </ol>
+      <p class="note">Für den Anfang reichen 10 Minuten am Tag. Wie schnell du vorankommst, hängt von dir und der Sprache ab.
+        Basierend auf der Methode von Vera F. Birkenbihl.</p>
+    </section>
 
     <section class="reviews" aria-labelledby="reviews-title">
       <h2 id="reviews-title">Das sagen Lernende</h2>
       <p class="sub">Echte Rezensionen aus dem App Store und von Google Play.</p>
       <div id="track" class="track" tabindex="0" role="group" aria-label="Rezensionen, seitlich wischen">
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Ich kann diese App sehr empfehlen. Sie spart viel Zeit und beschleunigt das Sprachenlernen deutlich 💯💥. Die Entwickler achten darauf, dass alles richtig funktioniert, und lösen alle Probleme sehr schnell.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· aus dem Polnischen übersetzt</span></figcaption>
+      </figure>
         <figure class="review">
         <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
         <blockquote>Beste App als zentrale Schaltstelle für mehrere Fremdsprachen. Die Birkenbihl-Methode (getestet wurde Spanisch) ist hier sehr gut umgesetzt: verständlich, konsequent und im Alltag wirklich nutzbar, vom Dekodieren bis zum aktiven Sprechen. Besonders beeindruckt hat mich das Engagement des Entwicklers: Auf sämtliche meiner Fehlermeldungen wurde sofort reagiert und diese wurden umgehend behoben. Dazu die ungewöhnlich faire Testphase von 30 Tagen – genug Zeit, um in Ruhe zu testen. Klare Empfehlung!</blockquote>
@@ -75,11 +98,6 @@
         <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
         <blockquote>Endlich eine App für Fans der Sprachlernmethode nach Vera F. Birkenbihl. Die vier Schritte der Methode werden unverfälscht und elegant umgesetzt. Sehr engagierter und vor allem offener Entwickler. Über kleinere Kinderkrankheiten kann man locker hinwegsehen, vor allem weil die App kontinuierlich verbessert wird. Ich wünsche der App und dem Entwickler einen großen Erfolg.</blockquote>
         <figcaption><strong>Stefan C.</strong> · Google Play</figcaption>
-      </figure>
-        <figure class="review">
-        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
-        <blockquote>Ich kann diese App sehr empfehlen. Sie spart viel Zeit und beschleunigt das Sprachenlernen deutlich 💯💥. Die Entwickler achten darauf, dass alles richtig funktioniert, und lösen alle Probleme sehr schnell.</blockquote>
-        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· aus dem Polnischen übersetzt</span></figcaption>
       </figure>
       </div>
       <div class="nav">

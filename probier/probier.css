@@ -11,14 +11,13 @@ h1 { font-size: 28px; line-height: 1.2; margin: 24px 0 8px; }
   border: 1px solid #d6d6e2; background: #fff; color: #1a1a2e; }
 .pills button[aria-pressed="true"] { background: #e3f6f2; border-color: #087a69; font-weight: 600; }
 .card { background: #f4f4f8; border-radius: 16px; padding: 20px; }
-.words { display: flex; flex-wrap: wrap; gap: 6px 4px; }
-.w { display: flex; flex-direction: column; padding: 4px 6px; border-radius: 8px; transition: background .15s; }
-.w b { font-size: 24px; }
-.w i { font-style: normal; font-size: 15px; color: #555570; }
+.words { display: flex; flex-wrap: wrap; gap: 2px; }
+.w { display: flex; flex-direction: column; padding: 2px 5px; border-radius: 8px; transition: background .15s; }
+.w b { font-size: 19px; }
+.w i { font-style: normal; font-size: 14px; color: #555570; }
 .w.on { background: #0fb49b; }
 .w.on b, .w.on i { color: #fff; }
-.label { margin: 16px 0 2px; font-size: 13px; color: #555570; text-transform: uppercase; letter-spacing: .04em; }
-.sense { margin: 0; font-size: 20px; font-weight: 600; color: #2563eb; }
+.sense { margin: 2px 0 14px 5px; font-size: 16px; font-weight: 600; color: #2563eb; }
 .play { margin-top: 18px; width: 100%; font: inherit; font-size: 18px; font-weight: 700; padding: 14px;
   border: 0; border-radius: 12px; background: #1a1a2e; color: #fff; cursor: pointer; }
 .video { display: block; width: 100%; height: auto; border-radius: 14px; margin: 18px 0 8px; background: #1a1a2e; }
@@ -29,6 +28,12 @@ h1 { font-size: 28px; line-height: 1.2; margin: 24px 0 8px; }
 .small a { color: #087a69; }
 /* hidden always wins over display rules. / hidden gewinnt immer gegen display-Regeln. */
 [hidden] { display: none !important; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+.shots figure { margin: 0; }
+.shots img { display: block; box-sizing: border-box; width: 100%; height: auto; border: 1px solid #d6d6e2; border-radius: 18px; }
+.shots figcaption { margin-top: 8px; font-size: 14px; text-align: center; }
+.steps { margin: 12px 0; padding-left: 22px; line-height: 1.5; }
+.steps li { margin-bottom: 8px; }
 h2 { font-size: 21px; margin: 32px 0 4px; }
 .hint { margin: 14px 0 0; font-size: 15px; line-height: 1.45; }
 .quiz { margin-top: 20px; border-top: 1px solid #d6d6e2; padding-top: 4px; }
@@ -76,7 +81,7 @@ h2 { font-size: 21px; margin: 32px 0 4px; }
   .fine { color: #b8b8c8; }
   .answers button:not(.right) { background: #12121c; color: #f0f0f5; }
   body { background: #12121c; color: #f0f0f5; }
-  .lead, .note, .small, .label, .w i { color: #b8b8c8; }
+  .lead, .note, .small, .w i { color: #b8b8c8; }
   .card { background: #1e1e2e; }
   .pills button { background: #1e1e2e; color: #f0f0f5; border-color: #3a3a52; }
   .pills button[aria-pressed="true"] { background: #173a38; border-color: #3fd0ba; }
