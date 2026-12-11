@@ -51,11 +51,25 @@ h2 { font-size: 21px; margin: 32px 0 4px; }
 .nav button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid #b9b9cc; background: none;
   color: inherit; font-size: 24px; line-height: 1; cursor: pointer; }
 .small a { display: inline-block; padding: 8px 2px; }
+.price a { color: #087a69; }
+.compare table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; line-height: 1.35; }
+.compare th, .compare td { padding: 10px 8px; text-align: left; vertical-align: top; border-bottom: 1px solid #d6d6e2; }
+.compare tbody th { width: 34%; padding-left: 0; font-weight: 500; }
+.compare thead th { font-size: 15px; }
+/* The free column stands out. / Die Gratis-Spalte ist hervorgehoben. */
+.compare tr > :nth-child(2) { background: #e3f6f2; font-weight: 600; }
+.compare thead th:nth-child(2) { border-radius: 10px 10px 0 0; color: #087a69; }
+.compare .cost > * { border-bottom: 0; }
+.compare .cost > :nth-child(2) { border-radius: 0 0 10px 10px; }
+.fine { font-size: 13px; line-height: 1.45; color: #555570; }
 @media (prefers-color-scheme: dark) {
   .review { background: #1e1e2e; }
   .review figcaption, .sub { color: #b8b8c8; }
   .stars { color: #f5b942; }
-  .small a { color: #3fd0ba; }
+  .small a, .price a, .compare thead th:nth-child(2) { color: #3fd0ba; }
+  .compare tr > :nth-child(2) { background: #173a38; }
+  .compare th, .compare td { border-color: #3a3a52; }
+  .fine { color: #b8b8c8; }
   .answers button:not(.right) { background: #12121c; color: #f0f0f5; }
   body { background: #12121c; color: #f0f0f5; }
   .lead, .note, .small, .label, .w i { color: #b8b8c8; }
