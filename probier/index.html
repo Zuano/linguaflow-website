@@ -2,9 +2,9 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <!-- Try-it landing page: experience word-by-word decoding before going to the store. No third parties.
-       Ausprobier-Seite: Wort-für-Wort-Dekodierung erleben, bevor es in den Store geht. Keine fremden Dienste. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <!-- Try-it landing page: experience word-by-word decoding before going to the store. Only third party: Cloudflare Web Analytics (cookie-free visit count).
+       Ausprobier-Seite: Wort-für-Wort-Dekodierung erleben, bevor es in den Store geht. Einziger fremder Dienst: Cloudflare Web Analytics (Besucherzählung ohne Cookies). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
@@ -121,5 +121,6 @@
     </div>
     <p class="small"><a href="/">Zur Website</a> · <a href="/kontakt/">Kontakt</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></p>
   </main>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7c42b58c8ea84d55a3af29e844db0df9"}'></script>
 </body>
 </html>
