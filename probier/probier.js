@@ -4,13 +4,19 @@
   // Word pairs and word timings (seconds) from the ElevenLabs alignment of each audio file.
   // Wortpaare und Wortzeiten (Sekunden) aus der ElevenLabs-Zeitmarkierung der jeweiligen Tondatei.
   var SAMPLES = {
-    en: { sense: 'Ich freue mich darauf.',
+    en: { name: 'Englisch', sense: 'Ich freue mich darauf.',
+      ask: 'Und was heißt dann „I am looking forward to Friday“?',
+      answers: ['Ich schaue am Freitag vorbei.', 'Ich freue mich auf Freitag.', 'Ich fahre am Freitag weiter.'], right: 1,
       words: [['I', 'Ich'], ['am', 'bin'], ['looking', 'schauend'], ['forward', 'vorwärts'], ['to', 'zu'], ['it.', 'es.']],
       times: [[0, .08], [.16, .27], [.33, .58], [.65, .93], [.96, 1.03], [1.13, 1.62]] },
-    es: { sense: 'Ich mag Kaffee.',
+    es: { name: 'Spanisch', sense: 'Ich mag Kaffee.',
+      ask: 'Und was heißt dann „Me gusta el vino“?',
+      answers: ['Ich mag Wein.', 'Ich kaufe Wein.', 'Der Wein ist teuer.'], right: 0,
       words: [['Me', 'Mir'], ['gusta', 'gefällt'], ['el', 'der'], ['café.', 'Kaffee.']],
       times: [[0, .16], [.2, .46], [.5, .56], [.64, 1.35]] },
-    it: { sense: 'Ich vermisse dich.',
+    it: { name: 'Italienisch', sense: 'Ich vermisse dich.',
+      ask: 'Und was heißt dann „Mi manchi tanto“?',
+      answers: ['Ich danke dir sehr.', 'Ich warte schon lange.', 'Ich vermisse dich sehr.'], right: 2,
       words: [['Mi', 'Mir'], ['manchi.', 'fehlst-du.']],
       times: [[0, .16], [.22, 1.11]] }
   };
@@ -30,6 +36,9 @@
   var wordsEl = document.getElementById('words');
   var senseEl = document.getElementById('sense');
   var playBtn = document.getElementById('play');
+  var quiz = document.getElementById('quiz');
+  var answersEl = document.getElementById('answers');
+  var feedback = document.getElementById('feedback');
   var audio = new Audio();
   audio.preload = 'none';
   var current = 'en';
@@ -50,10 +59,34 @@
       wordsEl.appendChild(w);
     });
     senseEl.textContent = s.sense;
+    document.getElementById('langname').textContent = s.name;
+    buildQuiz(s);
     document.querySelectorAll('.pills button').forEach(function (btn) {
       btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang));
     });
     playBtn.textContent = '▶ Anhören';
+  }
+
+  // One small transfer question; it appears after the first listening.
+  // Eine kleine Übertragungsfrage; sie erscheint nach dem ersten Anhören.
+  function buildQuiz(s) {
+    quiz.hidden = true;
+    document.getElementById('question').textContent = s.ask;
+    feedback.textContent = '';
+    answersEl.textContent = '';
+    s.answers.forEach(function (text, k) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = text;
+      btn.addEventListener('click', function () {
+        var ok = k === s.right;
+        btn.className = ok ? 'right' : 'wrong';
+        feedback.textContent = ok
+          ? 'Richtig! Du hast gerade einen neuen Satz verstanden, ganz ohne Vokabelliste.'
+          : 'Noch nicht. Schau dir oben die Wörter noch einmal an.';
+      });
+      answersEl.appendChild(btn);
+    });
   }
 
   // Highlight the word whose time span contains the current playback position.
@@ -69,7 +102,7 @@
 
   audio.addEventListener('play', function () { playBtn.textContent = '■ Stopp'; tick(); });
   audio.addEventListener('pause', function () { cancelAnimationFrame(frame); playBtn.textContent = '↻ Nochmal anhören'; tick(); });
-  audio.addEventListener('ended', function () { tick(); });
+  audio.addEventListener('ended', function () { tick(); quiz.hidden = false; });
 
   playBtn.addEventListener('click', function () {
     if (audio.paused) { audio.currentTime = 0; audio.play(); } else { audio.pause(); }
@@ -84,6 +117,21 @@
   iosBtn.href = ios; andBtn.href = android;
   if (isIOS) andBtn.hidden = true;
   if (isAndroid) iosBtn.hidden = true;
+
+  // Review carousel: swipe or use the arrows; nothing moves by itself.
+  // Rezensions-Karussell: wischen oder Pfeile; nichts bewegt sich von selbst.
+  var track = document.getElementById('track');
+  var cards = track.children;
+  function index() { return Math.round(track.scrollLeft / (cards[0].offsetWidth + 12)); }
+  function go(step) {
+    var k = (index() + step + cards.length) % cards.length;
+    track.scrollTo({ left: cards[k].offsetLeft, behavior: 'smooth' });
+  }
+  document.getElementById('prev').addEventListener('click', function () { go(-1); });
+  document.getElementById('next').addEventListener('click', function () { go(1); });
+  track.addEventListener('scroll', function () {
+    document.getElementById('count').textContent = (index() + 1) + ' / ' + cards.length;
+  });
 
   show('en');
 })();

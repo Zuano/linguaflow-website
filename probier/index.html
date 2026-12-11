@@ -20,7 +20,7 @@
       <span>LinguaFlow</span>
     </header>
 
-    <h1>Verstehen statt Vokabeln pauken</h1>
+    <h1>Lies und hör echte Texte auf <span id="langname">Englisch</span>, auch als Anfänger</h1>
     <p class="lead">Tippe auf „Anhören“ und lies mit: Unter jedem Wort steht, was es bedeutet.</p>
 
     <div class="pills" role="group" aria-label="Sprache wählen">
@@ -29,24 +29,72 @@
       <button type="button" data-lang="it" aria-pressed="false">Italienisch</button>
     </div>
 
-    <section class="card" aria-live="polite">
+    <section class="card">
       <div id="words" class="words"></div>
+      <p class="hint"><strong>Klingt komisch?</strong> Das ist Absicht: So baut die andere Sprache den Satz. Deshalb verstehst du ihn, ohne Vokabeln zu pauken.</p>
       <p class="label">Sinngemäß</p>
       <p id="sense" class="sense"></p>
       <button id="play" type="button" class="play">▶ Anhören</button>
+      <div id="quiz" class="quiz" hidden>
+        <p id="question" class="question"></p>
+        <div id="answers" class="answers"></div>
+        <p id="feedback" class="feedback" role="status"></p>
+      </div>
     </section>
-
-    <p class="note">So funktioniert LinguaFlow mit jedem Text, den du selbst einfügst oder fotografierst, in über 30 Sprachen.
-      Basierend auf der Methode von Vera F. Birkenbihl.</p>
-
-    <video class="video" controls preload="none" playsinline poster="promo-poster.png" src="promo.mp4"
-      aria-label="Kurzes Video: So funktioniert LinguaFlow"></video>
 
     <div class="stores">
       <a id="ios" class="btn" href="https://apps.apple.com/app/apple-store/id6744939323?pt=127767390&amp;ct=probier-web&amp;mt=8">App Store (iPhone, iPad)</a>
       <a id="android" class="btn" href="https://play.google.com/store/apps/details?id=com.linguaflow&amp;referrer=utm_source%3Dprobier%26utm_campaign%3Dprobier-web">Google Play (Android)</a>
     </div>
-    <p class="small">Gratis laden · <a href="/">Zur Website</a></p>
+    <p class="price"><strong>Dauerhaft kostenlos nutzbar, mit Limits.</strong> Eine Woche ohne Registrierung, danach mit kostenlosem Konto.<br>
+      Wer mehr will: Pro um 109,99 € im Jahr (ca. 9 € im Monat) oder 54,99 € für 3 Monate.</p>
+
+    <p class="note">So funktioniert LinguaFlow mit jedem Text, den du selbst einfügst oder fotografierst, in über 30 Sprachen.
+      Basierend auf der Methode von Vera F. Birkenbihl.</p>
+
+    <section class="reviews" aria-labelledby="reviews-title">
+      <h2 id="reviews-title">Das sagen Lernende</h2>
+      <p class="sub">Echte Rezensionen aus dem App Store und von Google Play.</p>
+      <div id="track" class="track" tabindex="0" role="group" aria-label="Rezensionen, seitlich wischen">
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Beste App als zentrale Schaltstelle für mehrere Fremdsprachen. Die Birkenbihl-Methode (getestet wurde Spanisch) ist hier sehr gut umgesetzt: verständlich, konsequent und im Alltag wirklich nutzbar, vom Dekodieren bis zum aktiven Sprechen. Besonders beeindruckt hat mich das Engagement des Entwicklers: Auf sämtliche meiner Fehlermeldungen wurde sofort reagiert und diese wurden umgehend behoben. Dazu die ungewöhnlich faire Testphase von 30 Tagen – genug Zeit, um in Ruhe zu testen. Klare Empfehlung!</blockquote>
+        <figcaption><strong>Doc W.</strong> · Google Play</figcaption>
+      </figure>
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Habe schon lange auf eine echte Umsetzung der Birkenbihlmethode gewartet und erhoffe mir mit dieser App deutliche Verbesserungen in meinen Bemühungen. Bisher lässt es sich gut an. Der Support ist Spitze.</blockquote>
+        <figcaption><strong>Celt0203</strong> · App Store</figcaption>
+      </figure>
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Ein großartiges Werkzeug zum Sprachenlernen 🔥 Am besten gefällt mir, dass man jetzt kostenlose E-Books findet, die man in seiner Zielsprache dekodieren und lesen kann! Nach meiner ersten Rezension hat sich der Entwickler gemeldet und auf mein Feedback gehört. Die Fehler sind behoben und es gibt neue Funktionen, die das Ganze viel angenehmer machen. Mit den neuen Wiedergabe-Optionen kann ich einzelne Wörter oder Sätze herausgreifen und so oft und so schnell abspielen, wie ich will. Danke fürs Zuhören.</blockquote>
+        <figcaption><strong>Ben S.</strong> · Google Play <span class="review-note" data-orig="en">· aus dem Englischen übersetzt</span></figcaption>
+      </figure>
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Endlich eine App für Fans der Sprachlernmethode nach Vera F. Birkenbihl. Die vier Schritte der Methode werden unverfälscht und elegant umgesetzt. Sehr engagierter und vor allem offener Entwickler. Über kleinere Kinderkrankheiten kann man locker hinwegsehen, vor allem weil die App kontinuierlich verbessert wird. Ich wünsche der App und dem Entwickler einen großen Erfolg.</blockquote>
+        <figcaption><strong>Stefan C.</strong> · Google Play</figcaption>
+      </figure>
+        <figure class="review">
+        <div class="stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>Ich kann diese App sehr empfehlen. Sie spart viel Zeit und beschleunigt das Sprachenlernen deutlich 💯💥. Die Entwickler achten darauf, dass alles richtig funktioniert, und lösen alle Probleme sehr schnell.</blockquote>
+        <figcaption><strong>Dawid J.</strong> · Google Play <span class="review-note" data-orig="pl">· aus dem Polnischen übersetzt</span></figcaption>
+      </figure>
+      </div>
+      <div class="nav">
+        <button id="prev" type="button" aria-label="Vorige Rezension">‹</button>
+        <span id="count">1 / 5</span>
+        <button id="next" type="button" aria-label="Nächste Rezension">›</button>
+      </div>
+    </section>
+
+    <h2>LinguaFlow im Video</h2>
+
+    <video class="video" controls preload="none" playsinline poster="promo-poster.png" src="promo.mp4"
+      aria-label="Kurzes Video: So funktioniert LinguaFlow"></video>
+
+    <p class="small"><a href="/">Zur Website</a> · <a href="/kontakt/">Kontakt</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></p>
   </main>
 </body>
 </html>
