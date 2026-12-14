@@ -57,6 +57,9 @@ for slug in SLUGS:
 STUBS += [
     ("hilfe/index.html", "hilfe.html"),
     ("unterstutzte-sprachen/index.html", "#sprachen"),
+    # Nur ein Datenordner von methode.html; Google ruft ihn trotzdem als Seite auf.
+    # / Only a data folder used by methode.html; Google still crawls it as a page.
+    ("methode-daten/index.html", "methode.html"),
     ("en/linguaflow-video-bibliothek/index.html", "youtube/"),
 ]
 
