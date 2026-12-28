@@ -6,10 +6,11 @@ on:
       - '**.css'
       - '**.js'
       - 'methode-daten/**'
+      - 'scripts/translate-site.py'
       - '.github/workflows/seo-browser-tests.yml'
   push:
     branches:
-      - 'seo/international-brand-method'
+      - 'seo/**'
 permissions:
   contents: read
 jobs:
@@ -21,6 +22,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Verify translation-safe editorial SEO (no API calls)
+        run: |
+          python -m py_compile scripts/translate-site.py
+          python - <<'PY'
+          import importlib.util
+          from pathlib import Path
+          import re
+          spec = importlib.util.spec_from_file_location('translate_site', 'scripts/translate-site.py')
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+          for slug, fields in module.HOMEPAGE_SEO.items():
+              page = Path(slug, 'index.html').read_text(encoding='utf-8')
+              assert module.apply_homepage_seo(page, slug) == page, slug + ': not idempotent'
+              old = re.sub(r'<title>[^<]*</title>', '<title>Translated old title</title>', page)
+              old = re.sub(r'(<meta name="description" content=")[^"]*(")', r'\1Translated old description\2', old)
+              assert module.apply_homepage_seo(old, slug) == page, slug + ': regeneration failed'
+              assert '<title>' + fields['title'] + '</title>' in page
+              print('PASS durable SEO', slug)
+          PY
+          python scripts/translate-site.py --seo-overrides-only
+          git diff --exit-code -- en/index.html en-gb/index.html pl/index.html
       - name: Install Chromium test runner
         run: |
           python -m pip install playwright==1.51.0
