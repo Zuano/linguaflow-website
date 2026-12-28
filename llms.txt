@@ -1,9 +1,24 @@
 # LinguaFlow
 
-> LinguaFlow ist eine Sprachlern-App für iOS und Android, inspiriert von der
+> LinguaFlow ist eine Sprachlern-App für iOS, Android und den Browser, inspiriert von der
 > Birkenbihl-Methode. Statt Vokabeln auswendig zu lernen, arbeitet sie mit
 > Wort-für-Wort-Dekodierung von echten Texten. Betreiber: LinguaFlow e.U.,
 > Österreich. Website-Sprache: Deutsch, mit 33 übersetzten Sprachversionen.
+
+## Sprachlernen / Language learning
+
+- [Offizielle englische Website](https://linguaflow.app/en/): Language learning with your own texts, word-by-word decoding, listening and speaking practice.
+- [Polnische Website / Polska wersja](https://linguaflow.app/pl/): Nauka języków inspirowana metodą Birkenbihla.
+- [Birkenbihl-Methode: Erklärung und interaktive Demo](https://linguaflow.app/methode.html)
+- [The Birkenbihl Method: four-step interactive demo](https://linguaflow.app/en/methode.html)
+- [Metoda Birkenbihla: cztery kroki](https://linguaflow.app/pl/methode.html)
+- [Learn languages with your own texts](https://linguaflow.app/en/learn-with-your-own-texts.html): Worked Spanish example, decoding, audio and active practice.
+- [Passive listening for language learning](https://linguaflow.app/en/passive-listening.html): Practical routine, active vs. passive listening and limitations.
+- [Web app](https://app.linguaflow.app/)
+- [Apple App Store](https://apps.apple.com/us/app/linguaflow-decoder/id6744939323)
+- [Google Play](https://play.google.com/store/apps/details?id=com.linguaflow)
+
+LinguaFlow is operated by LinguaFlow e.U., Austria. The app is inspired by the method described by Vera F. Birkenbihl, not a claim of endorsement. Learning results depend on practice, prior knowledge and goals.
 
 ## Zurück in deinen Beruf (Anerkennung in Deutschland)
 
