@@ -6,10 +6,11 @@ on:
       - '**.css'
       - '**.js'
       - 'methode-daten/**'
+      - 'scripts/translate-site.py'
       - '.github/workflows/seo-browser-tests.yml'
   push:
     branches:
-      - 'seo/international-brand-method'
+      - 'seo/**'
 permissions:
   contents: read
 jobs:
@@ -21,6 +22,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Verify translation-safe editorial SEO (no API calls)
+        run: |
+          python -m py_compile scripts/translate-site.py
+          python - <<'PY'
+          import importlib.util
+          from pathlib import Path
+          import re
+          spec = importlib.util.spec_from_file_location('translate_site', 'scripts/translate-site.py')
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+          for slug, fields in module.HOMEPAGE_SEO.items():
+              page = Path(slug, 'index.html').read_text(encoding='utf-8')
+              assert module.apply_homepage_seo(page, slug) == page, slug + ': not idempotent'
+              old = re.sub(r'<title>[^<]*</title>', '<title>Translated old title</title>', page)
+              old = re.sub(r'(<meta name="description" content=")[^"]*(")', r'\1Translated old description\2', old)
+              assert module.apply_homepage_seo(old, slug) == page, slug + ': regeneration failed'
+              assert '<title>' + fields['title'] + '</title>' in page
+              print('PASS durable SEO', slug)
+          PY
+          python scripts/translate-site.py --seo-overrides-only
+          git diff --exit-code -- en/index.html en-gb/index.html pl/index.html
       - name: Install Chromium test runner
         run: |
           python -m pip install playwright==1.51.0
@@ -42,7 +64,8 @@ jobs:
           Path('browser-test-results').mkdir(exist_ok=True)
           cases = [('/', 'de'), ('/en/', 'en'), ('/en-gb/', 'en-GB'), ('/pl/', 'pl'),
                    ('/methode.html','de'), ('/en/methode.html','en'),
-                   ('/en-gb/methode.html','en-GB'), ('/pl/methode.html','pl')]
+                   ('/en-gb/methode.html','en-GB'), ('/pl/methode.html','pl'),
+                   ('/en/learn-with-your-own-texts.html','en'), ('/en/passive-listening.html','en')]
           urls = {e.text for e in ET.parse('sitemap.xml').getroot().findall('.//{*}loc')}
           failures = []
           with sync_playwright() as pw:
@@ -80,6 +103,14 @@ jobs:
                               expect(page.locator('#mtText')).not_to_be_empty(timeout=15000)
                               page.locator('#mtSlow').click()
                               expect(page.locator('#mtSlow')).to_have_class(__import__('re').compile(r'\bactive\b'))
+                          elif path.endswith('learn-with-your-own-texts.html') or path.endswith('passive-listening.html'):
+                              expect(page.locator('main article')).to_be_visible()
+                              expect(page.locator('main article h2').first).to_be_visible()
+                              expect(page.locator('main article a[href="https://app.linguaflow.app"]')).to_be_visible()
+                              assert page.locator('main article a[href="/en/methode.html"]').count() == 1
+                              if device == 'mobile':
+                                  page.locator('#hamburger').click()
+                                  expect(page.locator('#hamburger')).to_have_attribute('aria-expanded', 'true')
                           else:
                               link = page.locator('a[href="methode.html"].btn-primary').first
                               expect(link).to_be_visible()
