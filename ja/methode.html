@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>3週間で100語の新しい単語を習得――単語リストは一切使わずに | ビルケンビール・メソッドに着想を得たLinguaFlow</title>
-  <meta name="description" content="語学アプリでは、言語は習得できません。このデモでは、20秒であなたの脳にこれまで欠けていたものが何かをお見せします。言語を選んで、今すぐ試してみてください。">
-  <meta property="og:title" content="3週間で100語の新しい単語を覚える――単語リストを一切使わずに">
-  <meta property="og:description" content="脳は言語をまったく異なる方法で記憶しています。このインタラクティブなデモでは、その仕組みを20秒で解説します。お好みの言語を選んで、今すぐ試してみてください。">
+  <title>ビルケンビール・メソッド：例を交えた4つのステップ | LinguaFlow</title>
+  <meta name="description" content="ビルケンビール・メソッドについて学びましょう：デコード、能動的・受動的リスニング、自主練習。インタラクティブなデモを無料で試してみてください。">
+  <meta property="og:title" content="ビルケンビール・メソッド：例を交えた4つのステップ | LinguaFlow">
+  <meta property="og:description" content="ビルケンビール・メソッドについて学びましょう：デコード、能動的・受動的リスニング、自主練習。インタラクティブなデモを無料で試してみてください。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://linguaflow.app/ja/methode.html">
   <meta property="og:image" content="https://linguaflow.app/img/og-image.png">
@@ -36,12 +36,12 @@
       "@type": "HowToStep",
       "position": 1,
       "name": "デコード",
-      "text": "外国語のテキストは、一語一語母国語に翻訳されます。この作業は、LinguaFlowアプリがすべて代行します。"
+      "text": "外国語のテキストは、単語ごとに母国語に翻訳されます。この作業は、LinguaFlowアプリがすべて代行します。"
     },
     {
       "@type": "HowToStep",
       "position": 2,
-      "name": "能動的な聞き取り",
+      "name": "能動的リスニング",
       "text": "テキストに集中して耳を傾け、同時に読み進め、こまめに一時停止する――そうすることで、外国語の音と意味が結びつきます。"
     },
     {
@@ -104,13 +104,13 @@
     <a href="./" class="logo">Lingua<span>Flow</span></a>
     <div class="nav-links" id="navLinks">
       <a href="methode.html">メソッド</a>
-      <a href="./#features">・機能</a>
-      <a href="./#sprachen">・言語</a>
-      <a href="/en/zurueck-in-deinen-beruf/">・認定</a>
-      <a href="./#preise">・料金</a>
-      <a href="ratgeber.html">・ガイド</a>
-      <a href="hilfe.html">・ヘルプ</a>
-      <a href="./#download" class="btn btn-primary btn-sm nav-cta">・アプリのダウンロード</a>
+      <a href="./#features">の特徴</a>
+      <a href="./#sprachen">言語</a>
+      <a href="/en/zurueck-in-deinen-beruf/">認定</a>
+      <a href="./#preise">価格</a>
+      <a href="ratgeber.html">ガイド</a>
+      <a href="hilfe.html">ヘルプ</a>
+      <a href="./#download" class="btn btn-primary btn-sm nav-cta">アプリのダウンロード</a>
     </div>
 <!-- i18n-navswitcher:start -->
     <select class="nav-lang-switcher" onchange="if(this.value)location.href=this.value" aria-label="Sprache / Language">
@@ -158,8 +158,8 @@
 
 <section class="page-header">
   <div class="container">
-    <h1>LinguaFlowの仕組みを体験しよう</h1>
-    <p>語学アプリだけでは言語は習得できません。この20秒のデモで、これまであなたの脳に欠けていたものが何なのかをお見せします――学習したい言語を選んで、今すぐ試してみてください。</p>
+    <h1>ビルケンビール・メソッド：語学学習の4つのステップ</h1>
+    <p>外国語のテキストを一語一語理解し、意識的に聞き取り、学習目標に合わせて練習しましょう。学習したい言語を選んで、インタラクティブなデモをお試しください。</p>
   </div>
 </section>
 
@@ -236,7 +236,7 @@
     <!-- Language choice / Sprachauswahl -->
     <div class="mt-setup" id="mtSetup">
       <div class="mt-field">
-        <label for="mtNative" data-ui="nativeLabel">私は～語を話します</label>
+        <label for="mtNative" data-ui="nativeLabel">私は～を話します</label>
         <select id="mtNative"></select>
       </div>
       <div class="mt-field">
@@ -251,7 +251,7 @@
       <!-- Example text player, like the app / Beispieltext-Player wie in der App -->
       <div class="mt-player">
         <div class="mt-player-head">
-          <h2 data-ui="playerTitle">入力するテキスト</h2>
+          <h2 data-ui="playerTitle">あなたのサンプルテキスト</h2>
           <div class="mt-controls">
             <button class="mt-btn mt-btn-play" id="mtPlay" aria-label="Abspielen">▶</button>
             <button class="mt-btn" id="mtSlow">🐢 <span data-ui="slow">ゆっくり</span></button>
@@ -259,7 +259,7 @@
           </div>
         </div>
         <div class="mt-text" id="mtText"></div>
-        <p class="mt-hint" id="mtHint" data-ui="playerHint">単語をタップすると、その箇所から音声が再生されます。</p>
+        <p class="mt-hint" id="mtHint" data-ui="playerHint">単語をタップすると、その箇所から再生が始まります。</p>
       </div>
 
       <!-- Overview / Inhaltsverzeichnis -->
@@ -274,11 +274,11 @@
       <article id="mtChapters">
         <section class="mt-chapter" id="k1">
           <div class="mt-chapter-head"><h2>LinguaFlowの仕組み</h2></div>
-          <div class="mt-chaptext">単語リストを覚えるだけでは、言語は習得できません。このページでは、ほんの数秒でその違いを実感していただけます： 上のサンプルテキストは実際に操作できるアプリ画面そのもので、この説明文は、単語が光りながら、ネイティブスピーカー並みの品質の音声ですぐに読み上げられます。LinguaFlowを使えば、脳が好む順序で言語を学べます。まず理解し、次に聞き、そして話す。 その背景にあるメソッドは、ビルケンビール・メソッドに着想を得ており、4つのステップで構成されています：解読、能動的リスニング、受動的リスニング、そして練習。ぜひ試してみてください――上の単語をタップしてみてください。</div>
+          <div class="mt-chaptext">単語リストを覚えるだけでは、言語は習得できません。このページでは、ほんの数秒でその違いを実感していただけます： 上のサンプルテキストは実際に操作できるアプリ画面そのものであり、この説明文は、単語が光りながら、ネイティブスピーカー並みの品質の音声で読み上げられます。LinguaFlowを使えば、脳が好む順序で言語を学べます。まず理解し、次に聞き、そして話す。 その背景にあるメソッドは、ビルケンビール・メソッドに着想を得ており、4つのステップで構成されています：解読、能動的リスニング、受動的リスニング、そして練習。ぜひ試してみてください――上の単語をタップしてみてください。</div>
         </section>
         <section class="mt-chapter" id="k2">
           <div class="mt-chapter-head"><h2>テキスト表示</h2></div>
-          <div class="mt-chaptext">上部には、アプリに表示されるのと同じテキストが表示されています。各単語は小さなカードになっており、上部に目標言語の単語、その下に母国語での意味が、目標言語の順序通りに単語ごとに並んでいます。その下には、文全体が流暢に翻訳されたものが再度表示されます。 異なる文字体系の言語の場合は、すべてが読めるように転写が1行追加されます。単語をタップすると、その箇所から音声再生が再開されます。</div>
+          <div class="mt-chaptext">上部には、アプリに表示されるのと同じテキストが表示されています。各単語は小さなカードになっており、上部に目標言語の単語、その下に母国語での意味が、目標言語の順序通りに単語ごとに並んでいます。その下には、文全体が流暢に翻訳されたものが再度表示されます。 異なる文字体系の言語の場合は、すべてが読めるよう、転写が1行追加されます。単語をタップすると、その箇所から音声再生が再開されます。</div>
         </section>
         <section class="mt-chapter" id="k3">
           <div class="mt-chapter-head"><h2>ステップ1：デコード</h2></div>
@@ -286,19 +286,19 @@
         </section>
         <section class="mt-chapter" id="k4">
           <div class="mt-chapter-head"><h2>ステップ2：能動的なリスニング</h2></div>
-          <div class="mt-chaptext">次に、テキストを聞きながら一緒に読み進めます。初心者の場合は、母国語の「意味の説明」の行を読み、目標言語をゆっくり聞き、頻繁に一時停止ボタンを押してください。そうすることで、脳が音と意味を結びつけるようになります。 上級者の方は、原文を読み進め、分からない単語がある時だけ、さっと下を見て確認します。その際、A-Bリピート機能を頻繁に活用しましょう。1つの文を選択してループ再生させるのです――上の機能で試してみてください。</div>
+          <div class="mt-chaptext">次に、テキストを聞きながら一緒に読み進めます。初心者の場合は、母語での意味の説明文を読み、学習言語の音声はゆっくり聞き、頻繁に一時停止ボタンを押してください。そうすることで、脳が音と意味を結びつけるようになります。 上級者の方は、原文を読み進め、分からない単語がある時だけ、さっと下を見て確認します。その際、A-Bリピート機能を頻繁に活用しましょう。1つの文を選択してループ再生させるのです――上の機能で試してみてください。</div>
         </section>
         <section class="mt-chapter" id="k5">
           <div class="mt-chapter-head"><h2>ステップ3：受動的なリスニング</h2></div>
           <div class="mt-chaptext">その後、片付けや散歩、眠りにつくときなど、バックグラウンドでテキストを流し続けてください。集中して聞く必要はありません。脳が言語の音やリズムを自然と記憶していくからです。これこそが、話すための準備なのです。</div>
         </section>
         <section class="mt-chapter" id="k6">
-          <div class="mt-chapter-head"><h2>ステップ4：目標が鍵を握る</h2></div>
-          <div class="mt-chaptext">ここからは、あなたの学習目標によって進め方が決まります。 単にその言語を理解したいだけなら、これで目標は達成済みです――ステップ2と3を続けてください。話すことを目指すなら、合唱のように声に出して練習しましょう。A-Bリピートで短い文を選び、再生速度を非常に遅く設定し、音声に合わせて同時に発声します――まるで合唱のように。 何か音が違えばすぐに気づき、自然と自分で修正できるようになります。これはどこでもできます。路面電車の中でも可能です。ヘッドフォンを使えば、まるで電話をしているように聞こえます。また、書き方を学びたい場合は、文章を1文ずつ書き写していけばいいのです。</div>
+          <div class="mt-chapter-head"><h2>ステップ4：目標次第</h2></div>
+          <div class="mt-chaptext">ここからは、あなたの学習目標によって進め方が決まります。 単に言語を理解したいだけなら、これで目標は達成済みです――ステップ2と3を続けるだけで十分です。話すことを目指すなら、合唱形式の練習に移りましょう。A-Bリピートで短い文を選び、再生速度を極限まで遅くし、音声に合わせて同時に発声します――まるで合唱のように。 何か音が違えばすぐに気づき、自然と自分で修正できるようになります。これはどこでもできます。路面電車の中でも可能です。ヘッドフォンを使えば、まるで電話をしているように聞こえます。また、書き方を学びたい場合は、文章を1文ずつ書き写していけばいいのです。</div>
         </section>
         <section class="mt-chapter" id="k7">
           <div class="mt-chapter-head"><h2>さあ、始めましょう</h2></div>
-          <div class="mt-chaptext">LinguaFlowはまさにこのように機能します――あなた自身のテキスト、写真、本を使い、30以上の言語で、完成された学習コースとネイティブレベルの音声を提供します。アプリをダウンロードして、今日から始めましょう。</div>
+          <div class="mt-chaptext">LinguaFlowはまさにこのように機能します――あなた自身のテキスト、写真、本を使い、30以上の言語で、完成された学習コースとネイティブレベルの音声で学習できます。アプリをダウンロードして、今日から始めましょう。</div>
         </section>
       </article>
 
@@ -317,25 +317,38 @@
   </div>
 </section>
 
+<section class="page-content" id="method-guide" aria-labelledby="method-guide-heading">
+  <article class="container" style="max-width:780px;">
+    <h2 id="method-guide-heading">ビルケンビール・メソッドとは？</h2>
+    <p>ヴェラ・F・ビルケンビールは、孤立した単語リストではなく、理解しやすいテキストから始める、自主的な外国語学習法を提唱しました。LinguaFlowは、この4つのステップをデジタルで実現しています。自分のテキストを使っても、サンプルから始めても構いません。</p>
+    <h3 style="margin-top:24px;">1. 解読：単語ごとに理解する</h3>
+    <p>英語からの例：「I like apples」は「Ich mag Äpfel」となります。 「I am looking forward to it」の場合、意味に沿った翻訳「Ich freue mich darauf」がさらに役立ちます。直訳は異文化の文構造を可視化し、自然な翻訳はその意味を説明します。多義語の場合は、文脈が鍵となります。</p>
+    <h3 style="margin-top:24px;">2. 積極的に聞き、一緒に読む</h3>
+    <p>同じ短いテキストを聞きながら、一緒に読んでみましょう。難しい箇所では一時停止し、意味が理解できるまで個々の文を繰り返してください。慣れてから、スピードを上げていきましょう。</p>
+    <h3 style="margin-top:24px;">3. 受動的なリスニング</h3>
+    <p>すでに理解したテキストを、日常の活動中に再度再生してみましょう。そうすることで、その音に慣れ親しむことができます。受動的なリスニングは、意識的な理解や能動的な言語練習に代わるものではありません。</p>
+    <h3 style="margin-top:24px;">4. 自分で練習する</h3>
+    <p>短い一節を復唱したり、記憶を頼りに文章を書いたり、簡単な会話を行ってみましょう。主に読解を重視したい人は、仕事でその言語を話さなければならない人とは、学習の重点を異なって設定することができます。</p>
+    <h3 style="margin-top:24px;">今日の簡単な学習手順</h3>
+    <p>短いテキストを選び、内容を解読し、翻訳付きで聴いてみましょう。その後、助けを借りずに一文を理解してみてください。後で再び音声を再生し、必要に応じて一緒に話してみてください。 学習の進捗は、既知の知識、練習時間、目標などによって異なります。新しい単語を何語習得できるかという具体的な数字は約束できません。</p>
+    <p style="margin-top:24px;"><a href="https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=3563991" target="_blank" rel="noopener">元となった方法について：Vera F. Birkenbihl著『Sprachen lernen leicht gemacht!』（GABAL、1997年）、参考文献。</a></p>
+    <p style="margin-top:24px;"><a class="btn btn-primary" href="https://app.linguaflow.app">LinguaFlowを使って自分の文章を解読する</a></p>
+    <p><a href="hilfe.html">アプリと学習法に関する質問</a></p>
+  </article>
+</section>
+
 <footer class="footer">
   <div class="container">
     <div class="footer-bottom">
       <span>© 2026 LinguaFlow e.U. すべての権利を留保します。</span>
       <div style="display:flex;gap:16px;flex-wrap:wrap;">
         <a href="./">ホーム</a>
-        
         <a href="/en/was-ist-neu.html">新着情報</a>
-        
         <a href="/en/funktionen.html">機能</a>
-        
         <a href="ratgeber.html">ガイド</a>
-        
         <a href="impressum.html">サイト運営者情報</a>
-        
         <a href="datenschutz.html">プライバシーポリシー</a>
-        
         <a href="/pro/kuendigen.html">購読の解約</a>
-        
         <a href="/pro/kuendigen.html#widerruf">契約の撤回</a>
       </div>
     </div>

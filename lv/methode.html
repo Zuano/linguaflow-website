@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>100 jauni vārdi 3 nedēļu laikā – bez neviena vārdu saraksta | LinguaFlow, iedvesmots no Birkenbihla metodes</title>
-  <meta name="description" content="Valodu lietotnes tev nemāca valodu. Šī demonstrācija 20 sekundēs parādīs, kas līdz šim ir trūcis tavam smadzenēm – izvēlies valodu un izmēģini to uzreiz.">
-  <meta property="og:title" content="100 jauni vārdi 3 nedēļu laikā – bez neviena vārdu saraksta">
-  <meta property="og:description" content="Tavi smadzenes valodas uzglabā pavisam citādi. Šī interaktīvā demonstrācija 20 sekundēs parādīs, kā tas notiek – izvēlies savu valodu un izmēģini to uzreiz.">
+  <title>Birkenbihla metode: 4 soļi ar piemēriem | LinguaFlow</title>
+  <meta name="description" content="Iepazīsties ar Birkenbihla metodi: dekodēšana, aktīvā un pasīvā klausīšanās, patstāvīgas nodarbības. Izmēģini interaktīvo demo bez maksas.">
+  <meta property="og:title" content="Birkenbihla metode: 4 soļi ar piemēriem | LinguaFlow">
+  <meta property="og:description" content="Iepazīsties ar Birkenbihla metodi: dekodēšana, aktīvā un pasīvā klausīšanās, patstāvīgas nodarbības. Izmēģini interaktīvo demo bez maksas.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://linguaflow.app/lv/methode.html">
   <meta property="og:image" content="https://linguaflow.app/img/og-image.png">
@@ -35,8 +35,8 @@
     {
       "@type": "HowToStep",
       "position": 1,
-      "name": "Dekodēšana",
-      "text": "Teksts svešvalodā tiek tulkots vārds vārdā dzimtajā valodā. Šo darbību pilnībā veic „LinguaFlow“ lietotne."
+      "name": "Dekodēt",
+      "text": "Teksts svešvalodā tiek tulkots vārds vārdā dzimtajā valodā. Šo darbību pilnībā veic lietotne „LinguaFlow“."
     },
     {
       "@type": "HowToStep",
@@ -54,7 +54,7 @@
       "@type": "HowToStep",
       "position": 4,
       "name": "Mācīties atbilstoši mācību mērķim",
-      "text": "Vienkārši saprast: palikt pie 2. un 3. soļa. Runāt: runāt kopā ar atkārtojumu „A–B” ļoti lēnā tempā. Rakstīt: pierakstīt tekstu teikumu pa teikumam."
+      "text": "Vienkārši saprast: palikt pie 2. un 3. soļa. Runāt: runāt kopā ar citiem, atkārtojot A–B, ļoti lēnā tempā. Rakstīt: pierakstīt tekstu teikumu pa teikumam."
     }
   ]
 }
@@ -103,20 +103,13 @@
   <div class="container">
     <a href="./" class="logo">Lingua<span>Flow</span></a>
     <div class="nav-links" id="navLinks">
-      <a href="methode.html">Metode</a>
-      
-      <a href="./#features">Funkcijas</a>
-      
+      <a href="methode.html">Metodes</a>
+      <a href="./#features">iezīmes</a>
       <a href="./#sprachen">Valodas</a>
-      
       <a href="/en/zurueck-in-deinen-beruf/">Atzinība</a>
-      
       <a href="./#preise">Cenas</a>
-      
       <a href="ratgeber.html">Ceļvedis</a>
-      
       <a href="hilfe.html">Palīdzība</a>
-      
       <a href="./#download" class="btn btn-primary btn-sm nav-cta">Lejupielādēt lietotni</a>
     </div>
 <!-- i18n-navswitcher:start -->
@@ -165,8 +158,8 @@
 
 <section class="page-header">
   <div class="container">
-    <h1>Uzzini, kā darbojas LinguaFlow</h1>
-    <p>Valodu lietotnes tev nemāca valodu. Šī demo 20 sekundēs parādīs, kas līdz šim ir trūcis tavam smadzenēm – izvēlies valodu un izmēģini to uzreiz.</p>
+    <h1>Birkenbihla metode: 4 soļi valodu apguvei</h1>
+    <p>Saproti svešvalodas tekstus vārdu pa vārdam, apzināti tos klausies un vingrinies atbilstoši savam mācību mērķim. Izvēlies valodas un izmēģini interaktīvo demo versiju.</p>
   </div>
 </section>
 
@@ -250,7 +243,7 @@
         <label for="mtTarget" data-ui="targetLabel">Es vēlos mācīties</label>
         <select id="mtTarget"></select>
       </div>
-      <button class="btn btn-primary" id="mtStart" data-ui="start">Sākt</button>
+      <button class="btn btn-primary" id="mtStart" data-ui="start">Sāksim</button>
     </div>
 
     <div id="mtApp" hidden>
@@ -258,15 +251,15 @@
       <!-- Example text player, like the app / Beispieltext-Player wie in der App -->
       <div class="mt-player">
         <div class="mt-player-head">
-          <h2 data-ui="playerTitle">Tavs parauga teksts</h2>
+          <h2 data-ui="playerTitle">Tavs paraugteksts</h2>
           <div class="mt-controls">
             <button class="mt-btn mt-btn-play" id="mtPlay" aria-label="Abspielen">▶</button>
-            <button class="mt-btn" id="mtSlow">🐢 <span data-ui="slow">Lēni</span></button>
+            <button class="mt-btn" id="mtSlow">🐢 <span data-ui="slow">Lēnām</span></button>
             <button class="mt-btn" id="mtAB"><span data-ui="ab">A–B</span></button>
           </div>
         </div>
         <div class="mt-text" id="mtText"></div>
-        <p class="mt-hint" id="mtHint" data-ui="playerHint">Pieskarieties kādam vārdam – balss sāks atskaņoties tieši no šīs vietas.</p>
+        <p class="mt-hint" id="mtHint" data-ui="playerHint">Pieskarieties kādam vārdam – balss sāks atskaņot tieši no šīs vietas.</p>
       </div>
 
       <!-- Overview / Inhaltsverzeichnis -->
@@ -280,16 +273,16 @@
            Suchmaschinen; JS rendert die gewählte Muttersprache. -->
       <article id="mtChapters">
         <section class="mt-chapter" id="k1">
-          <div class="mt-chapter-head"><h2>Tā darbojas LinguaFlow</h2></div>
-          <div class="mt-chaptext">Ja tu mācies vārdu sarakstus, tu nemācies valodu. Šajā lapā tu redzēsi, kā dažu sekunžu laikā viss mainās: Augšējais parauga teksts ir reāls lietotnes skats, ko vari izmēģināt, un šo paskaidrojumu tev uzreiz nolasīs balss ar dzimtās valodas runātāja kvalitāti, kamēr vārdi izgaismojas. Ar LinguaFlow tu apgūsti valodas tā, kā to vēlas tava smadzenes: vispirms saprast, tad klausīties, tad runāt. Šīs metodes pamatā ir Birkenbihla metode, un tai ir četri soļi: dekodēšana, aktīvā klausīšanās, pasīvā klausīšanās un praktizēšana. Izmēģini — pieskarieties kādam vārdam augšā.</div>
+          <div class="mt-chapter-head"><h2>Kā darbojas LinguaFlow</h2></div>
+          <div class="mt-chaptext">Ja tu mācies vārdu sarakstus, tu nemācies valodu. Šajā lapā tu redzēsi, kā dažu sekunžu laikā viss mainās: Augšējais parauga teksts ir reāls lietotnes skats, ko vari izmēģināt, un šo paskaidrojumu tev uzreiz nolasīs balss ar dzimtās valodas runātāja kvalitāti, kamēr vārdi izgaismojas. Ar LinguaFlow tu apgūsti valodas tā, kā to vēlas tava smadzenes: vispirms saprast, tad klausīties, tad runāt. Šīs metodes pamatā ir Birkenbihla metode, un tai ir četri posmi: dekodēšana, aktīvā klausīšanās, pasīvā klausīšanās un praktizēšana. Izmēģini to — pieskarieties kādam vārdam augšā.</div>
         </section>
         <section class="mt-chapter" id="k2">
           <div class="mt-chapter-head"><h2>Teksta skats</h2></div>
-          <div class="mt-chaptext">Augšā tu redzi tekstu tieši tā, kā to parāda lietotne. Katrs vārds ir kā maza kartīte: augšā — vārds mērķa valodā, zem tā — tā nozīme tavā dzimtajā valodā — vārds pēc vārda, mērķa valodas secībā. Zem tā atrodas viss teikums, kas vēlreiz ir raiti tulkots. Valodām ar citu rakstību tiek pievienota rinda ar transkripciju, lai tu varētu visu izlasīt. Pieskarieties kādam vārdam: balss turpinās atskaņot tieši no šīs vietas.</div>
+          <div class="mt-chaptext">Augšā tu redzi tekstu tieši tādu, kādu to parāda lietotne. Katrs vārds ir kā maza kartīte: augšā — vārds mērķvalodā, zem tā — tā nozīme tavā dzimtajā valodā — vārds pēc vārda, mērķvalodas secībā. Zem tā atkal ir redzams viss teikums, kas ir raiti tulkots. Valodām ar citu rakstību tiek pievienota rinda ar transkripciju, lai tu varētu visu izlasīt. Pieskarieties kādam vārdam: balss turpinās atskaņot tieši no šīs vietas.</div>
         </section>
         <section class="mt-chapter" id="k3">
           <div class="mt-chapter-head"><h2>1. solis: dekodēšana</h2></div>
-          <div class="mt-chaptext">Šo vārdu pa vārdam tulkojumu sauc par dekodēšanu. Tas apzināti skan nelīdzeni — jo tieši tā tu redzi, kā valoda patiesībā ir uzbūvēta, nemaz nemācoties no galvas gramatikas noteikumus. Agrāk to darīja stundām ilgi ar rokām, izmantojot vārdnīcu. LinguaFlow lietotne šo soli veic pilnībā tavā vietā — katram tekstam, ko vēlies apgūt.</div>
+          <div class="mt-chaptext">Šo vārdu pa vārdam tulkojumu sauc par dekodēšanu. Tas apzināti skan nelīdzeni — jo tieši tā tu redzi, kā valoda patiesībā ir uzbūvēta, nemaz nemācoties no galvas gramatikas likumus. Agrāk to darīja stundām ilgi ar rokām, izmantojot vārdnīcu. LinguaFlow lietotne šo soli veic pilnībā tavā vietā — katram tekstam, ko vēlies apgūt.</div>
         </section>
         <section class="mt-chapter" id="k4">
           <div class="mt-chapter-head"><h2>2. solis: Aktīvā klausīšanās</h2></div>
@@ -297,15 +290,15 @@
         </section>
         <section class="mt-chapter" id="k5">
           <div class="mt-chapter-head"><h2>3. solis: Pasīvā klausīšanās</h2></div>
-          <div class="mt-chaptext">Pēc tam ļauj tekstam turpināt skanēt fonā — sakārtojot telpu, pastaigājoties vai aizmiegot. Tev nav jākoncentrējas uz klausīšanos: tava smadzenes pašas iegaumē valodas skaņu un melodiju. Tieši tas ir sagatavošanās runāšanai.</div>
+          <div class="mt-chaptext">Pēc tam ļauj tekstam turpināt skanēt fonā — sakārtojot telpu, pastaigājoties vai aizmiegot. Tev nav jākoncentrējas uz klausīšanos: tavi smadzenes pašas iegaumē valodas skaņu un melodiju. Tieši tas ir sagatavošanās runāšanai.</div>
         </section>
         <section class="mt-chapter" id="k6">
           <div class="mt-chapter-head"><h2>4. solis: izšķirīgs ir tavs mērķis</h2></div>
-          <div class="mt-chaptext">No šī brīža izšķirošais faktors ir tavs mācību mērķis. Ja vēlies tikai saprast valodu, tad mērķis jau ir sasniegts — vienkārši turpini ar otro un trešo soli. Ja vēlies runāt, tad seko kora runāšana: izmanto A-B atkārtošanu, izvēlies īsu teikumu, iestati ļoti lēnu ātrumu un runā līdzi balsij — kā korī. Tu uzreiz dzirdēsi, ja kaut kas skan citādi, un pats sevi izlabosi. To var darīt jebkur, pat tramvajā: ar austiņām tas skan kā telefona saruna. Un, ja vēlies iemācīties rakstīt, vienkārši pieraksti tekstu teikumu pa teikumam.</div>
+          <div class="mt-chaptext">No šī brīža izšķirošais faktors ir tavs mācību mērķis. Ja vēlies tikai saprast valodu, mērķis jau ir sasniegts — vienkārši turpini ar otro un trešo soli. Ja vēlies runāt, nāk kārta kora runāšanai: izmanto A-B atkārtošanu, izvēlies īsu teikumu, iestati ļoti lēnu ātrumu un runā līdzi balsij — kā korī. Tu uzreiz dzirdēsi, ja kaut kas skan citādi, un pats sevi izlabosi. To var darīt jebkur, pat tramvajā: ar austiņām tas skan kā telefonsaruna. Un, ja vēlies iemācīties rakstīt, vienkārši pieraksti tekstu teikumu pa teikumam.</div>
         </section>
         <section class="mt-chapter" id="k7">
           <div class="mt-chapter-head"><h2>Sāc</h2></div>
-          <div class="mt-chaptext">Tieši tā darbojas „LinguaFlow“ — ar taviem paša tekstiem, fotogrāfijām un grāmatām, gatavu mācību programmu un dzimtās valodas līmeņa balsīm vairāk nekā 30 valodās. Lejupielādē lietotni un sāc jau šodien.</div>
+          <div class="mt-chaptext">Tieši tā darbojas „LinguaFlow“ — ar taviem paša tekstiem, fotogrāfijām un grāmatām, gatavu mācību ceļu un dzimtās valodas līmeņa balsīm vairāk nekā 30 valodās. Lejupielādē lietotni un sāc jau šodien.</div>
         </section>
       </article>
 
@@ -324,25 +317,38 @@
   </div>
 </section>
 
+<section class="page-content" id="method-guide" aria-labelledby="method-guide-heading">
+  <article class="container" style="max-width:780px;">
+    <h2 id="method-guide-heading">Kā darbojas Birkenbihlas metode?</h2>
+    <p>Vera F. Birkenbihl aprakstīja metodi patstāvīgai svešvalodu apguvei, kas sākas ar saprotamiem tekstiem, nevis izolētiem vārdu sarakstiem. LinguaFlow digitāli īsteno šos četrus soļus. Tu vari izmantot savu tekstu vai sākt ar paraugu.</p>
+    <h3 style="margin-top:24px;">1. Dekodēšana: saprast vārdu pa vārdam</h3>
+    <p>Piemērs no angļu valodas: “I like apples” kļūst par “Man patīk āboli”. Frāzē “I am looking forward to it” papildus palīdz arī jēgas tulkojums “Es to gaidu ar nepacietību”. Burtiskais teksts parāda svešvalodas teikuma struktūru, savukārt dabiskais tulkojums izskaidro nozīmi. Daudznozīmīgu vārdu gadījumā izšķirošs ir konteksts.</p>
+    <h3 style="margin-top:24px;">2. Aktīva klausīšanās un līdzi lasīšana</h3>
+    <p>Klausies to pašu īso tekstu un lasi līdzi. Apstājies grūtajās vietās un atkārto atsevišķus teikumus, līdz vari izsekot jēgai. Palielini tempu tikai tad, kad jūties ar to ērti.</p>
+    <h3 style="margin-top:24px;">3. Pasīvā klausīšanās</h3>
+    <p>Atkārto jau saprasto tekstu, veicot ikdienas darbības. Tādējādi vari pierast pie valodas skaņas. Pasīvā klausīšanās neaizstāj ne apzinātu saprašanu, ne aktīvu valodas lietošanu.</p>
+    <h3 style="margin-top:24px;">4. Patstāvīga prakse</h3>
+    <p>Atkārto īsu fragmentu, uzraksti teikumu no atmiņas vai veic vienkāršu dialogu. Tie, kas galvenokārt vēlas lasīt, var izvirzīt citus mērķus nekā tie, kam valoda ir nepieciešama darbā.</p>
+    <h3 style="margin-top:24px;">Vienkārša mācību programma šodienai</h3>
+    <p>Izvēlies īsu tekstu, izlasī to un noklausies kopā ar tulkojumu. Pēc tam mēģini saprast vienu teikumu bez palīdzības. Vēlāk atkārto audioierakstu un, ja nepieciešams, atkārto līdzi. Mācīšanās progress ir atkarīgs, cita starpā, no iepriekšējām zināšanām, veltītā laika un mērķa; nav iespējams solīt konkrētu jauno vārdu skaitu.</p>
+    <p style="margin-top:24px;"><a href="https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=3563991" target="_blank" rel="noopener">Par sākotnējo metodi: Vera F. Birkenbihl, Sprachen lernen leicht gemacht! (GABAL, 1997), bibliogrāfiskā atsauce</a>.</p>
+    <p style="margin-top:24px;"><a class="btn btn-primary" href="https://app.linguaflow.app">Dekodējiet savus tekstus ar LinguaFlow</a></p>
+    <p><a href="hilfe.html">Jautājumi par lietotni un metodi</a></p>
+  </article>
+</section>
+
 <footer class="footer">
   <div class="container">
     <div class="footer-bottom">
       <span>© 2026 LinguaFlow e.U. Visas tiesības aizsargātas.</span>
       <div style="display:flex;gap:16px;flex-wrap:wrap;">
         <a href="./">Sākumlapa</a>
-        
         <a href="/en/was-ist-neu.html">Jaunumi</a>
-        
         <a href="/en/funktionen.html">Funkcijas</a>
-        
         <a href="ratgeber.html">Padomi</a>
-        
         <a href="impressum.html">Autortiesības Datu</a>
-        
         <a href="datenschutz.html">aizsardzība</a>
-        
         <a href="/pro/kuendigen.html">Atteikt abonementu</a>
-        
         <a href="/pro/kuendigen.html#widerruf">Atcelt līgumu</a>
       </div>
     </div>
