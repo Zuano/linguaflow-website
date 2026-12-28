@@ -919,6 +919,19 @@ def apply_homepage_seo(html: str, slug: str) -> str:
     replace_one(r'(<a href="methode\.html" class="btn btn-primary">)[^<]*(</a>)',
                 lambda m: m.group(1) + html_escape(fields["method"]) + m.group(2))
 
+    # Link the two manually maintained English guides from English homepages.
+    # This block is regenerated after every translation, including cache hits.
+    if slug in {"en", "en-gb"}:
+        html = re.sub(r'\n?[ \t]*<!-- seo-guides:start -->.*?<!-- seo-guides:end -->',
+                      '', html, flags=re.DOTALL)
+        replace_one(
+            r'(<a href="methode\.html" class="btn btn-primary">[^<]*</a>)',
+            lambda m: m.group(1) + '\n      <!-- seo-guides:start -->\n'
+            '      <p style="margin-top:16px;"><a href="/en/learn-with-your-own-texts.html">Learn with your own texts</a> · '
+            '<a href="/en/passive-listening.html">Active and passive listening</a></p>\n'
+            '      <!-- seo-guides:end -->',
+        )
+
     # Localise visible store links only; retain stable organization/app IDs
     # and canonical identity links in JSON-LD.
     html = re.sub(r'(href="https://play\.google\.com/store/apps/details\?id=com\.linguaflow(?:&amp;|&)hl=)[A-Za-z_-]+(")',
@@ -1019,6 +1032,8 @@ EXTRA_SITEMAP_PATHS = [
     # / English versions maintained by hand, not translated (2026-11-07)
     "en/agb.html",
     "en/widerruf.html",
+    "en/learn-with-your-own-texts.html",
+    "en/passive-listening.html",
     "datenschutz-extension.html",
     "privacy-extension.html",
 ]
