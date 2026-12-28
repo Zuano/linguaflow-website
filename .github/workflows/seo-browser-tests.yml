@@ -1,0 +1,113 @@
+name: SEO browser smoke tests
+on:
+  pull_request:
+    paths:
+      - '**.html'
+      - '**.css'
+      - '**.js'
+      - 'methode-daten/**'
+      - '.github/workflows/seo-browser-tests.yml'
+  push:
+    branches:
+      - 'seo/international-brand-method'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Chromium test runner
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Test local website on desktop and mobile
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/seo-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright, expect
+          import json, time, urllib.request, xml.etree.ElementTree as ET
+          from pathlib import Path
+          base = 'http://127.0.0.1:8765'
+          for attempt in range(30):
+              try:
+                  urllib.request.urlopen(base, timeout=1).close()
+                  break
+              except Exception:
+                  time.sleep(0.5)
+          Path('browser-test-results').mkdir(exist_ok=True)
+          cases = [('/', 'de'), ('/en/', 'en'), ('/en-gb/', 'en-GB'), ('/pl/', 'pl'),
+                   ('/methode.html','de'), ('/en/methode.html','en'),
+                   ('/en-gb/methode.html','en-GB'), ('/pl/methode.html','pl')]
+          urls = {e.text for e in ET.parse('sitemap.xml').getroot().findall('.//{*}loc')}
+          failures = []
+          with sync_playwright() as pw:
+              browser = pw.chromium.launch()
+              for device, viewport in [('desktop', {'width': 1440, 'height': 900}), ('mobile', {'width': 390, 'height': 844})]:
+                  for path, lang in cases:
+                      ctx = browser.new_context(viewport=viewport, is_mobile=(device=='mobile'), has_touch=(device=='mobile'), locale=lang)
+                      # No analytics, payments, or third-party calls in this local test.
+                      ctx.route('**/*', lambda route: route.continue_() if route.request.url.startswith(base + '/') else route.abort())
+                      page = ctx.new_page()
+                      errors, broken = [], []
+                      page.on('pageerror', lambda error: errors.append(str(error)))
+                      page.on('response', lambda response: broken.append(str(response.status)+' '+response.url) if response.url.startswith(base+'/') and response.status >= 400 else None)
+                      label = device + '-' + (path.strip('/').replace('/','-') or 'home')
+                      try:
+                          response = page.goto(base+path, wait_until='domcontentloaded', timeout=20000)
+                          assert response and response.status == 200
+                          expect(page.locator('h1')).to_have_count(1)
+                          expect(page.locator('h1')).to_be_visible()
+                          assert page.locator('html').get_attribute('lang').lower() == lang.lower()
+                          assert page.title().strip()
+                          assert page.locator('meta[name=description]').get_attribute('content').strip()
+                          canonical = page.locator('link[rel=canonical]').get_attribute('href')
+                          assert canonical == 'https://linguaflow.app'+path, canonical
+                          assert canonical in urls, canonical
+                          for value in page.locator('script[type="application/ld+json"]').all_text_contents():
+                              json.loads(value)
+                          if 'methode.html' in path:
+                              expect(page.locator('#method-guide')).to_be_visible()
+                              expect(page.locator('#mtNative option').first).to_be_attached(timeout=15000)
+                              page.select_option('#mtNative', 'de' if lang == 'de' else ('pl' if lang == 'pl' else 'en'))
+                              page.select_option('#mtTarget', 'en' if lang in ('de','pl') else 'de')
+                              page.locator('#mtStart').click()
+                              expect(page.locator('#mtApp')).to_be_visible()
+                              expect(page.locator('#mtText')).not_to_be_empty(timeout=15000)
+                              page.locator('#mtSlow').click()
+                              expect(page.locator('#mtSlow')).to_have_class(__import__('re').compile(r'\bactive\b'))
+                          else:
+                              link = page.locator('a[href="methode.html"].btn-primary').first
+                              expect(link).to_be_visible()
+                              link.click()
+                              expect(page.locator('#method-guide')).to_be_visible(timeout=15000)
+                              page.go_back(wait_until='domcontentloaded')
+                              expect(page.locator('h1')).to_be_visible()
+                          page.screenshot(path='browser-test-results/'+label.replace('.html','')+'.png')
+                          assert not errors, errors
+                          assert not broken, broken
+                          print('PASS', label, flush=True)
+                      except Exception as error:
+                          failures.append(label+': '+str(error))
+                          print('FAIL', label, str(error), flush=True)
+                          try:
+                              page.screenshot(path='browser-test-results/'+label.replace('.html','')+'-failed.png')
+                          except Exception:
+                              pass
+                      finally:
+                          ctx.close()
+              browser.close()
+          print('Completed:', len(cases)*2-len(failures), 'passed;', len(failures), 'failed')
+          if failures:
+              raise SystemExit('\n'.join(failures))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seo-browser-screenshots
+          path: browser-test-results/
+          retention-days: 7
