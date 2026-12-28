@@ -64,7 +64,8 @@ jobs:
           Path('browser-test-results').mkdir(exist_ok=True)
           cases = [('/', 'de'), ('/en/', 'en'), ('/en-gb/', 'en-GB'), ('/pl/', 'pl'),
                    ('/methode.html','de'), ('/en/methode.html','en'),
-                   ('/en-gb/methode.html','en-GB'), ('/pl/methode.html','pl')]
+                   ('/en-gb/methode.html','en-GB'), ('/pl/methode.html','pl'),
+                   ('/en/learn-with-your-own-texts.html','en'), ('/en/passive-listening.html','en')]
           urls = {e.text for e in ET.parse('sitemap.xml').getroot().findall('.//{*}loc')}
           failures = []
           with sync_playwright() as pw:
@@ -102,6 +103,14 @@ jobs:
                               expect(page.locator('#mtText')).not_to_be_empty(timeout=15000)
                               page.locator('#mtSlow').click()
                               expect(page.locator('#mtSlow')).to_have_class(__import__('re').compile(r'\bactive\b'))
+                          elif path.endswith('learn-with-your-own-texts.html') or path.endswith('passive-listening.html'):
+                              expect(page.locator('main article')).to_be_visible()
+                              expect(page.locator('main article h2').first).to_be_visible()
+                              expect(page.locator('main article a[href="https://app.linguaflow.app"]')).to_be_visible()
+                              assert page.locator('main article a[href="/en/methode.html"]').count() == 1
+                              if device == 'mobile':
+                                  page.locator('#hamburger').click()
+                                  expect(page.locator('#hamburger')).to_have_attribute('aria-expanded', 'true')
                           else:
                               link = page.locator('a[href="methode.html"].btn-primary').first
                               expect(link).to_be_visible()
