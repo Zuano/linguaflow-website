@@ -1,4 +1,4 @@
 {
-  "ios": { "recommendedBuild": 227, "minimumBuild": 186 },
+  "ios": { "recommendedBuild": 252, "minimumBuild": 186 },
   "android": { "recommendedVersionCode": 193, "minimumVersionCode": 0 }
 }
